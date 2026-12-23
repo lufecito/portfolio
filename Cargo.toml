@@ -1,0 +1,19 @@
+[package]
+name = "luisfontecilla-site"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Static site generator for luisfontecilla.cl"
+
+[[bin]]
+name = "site"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = "1.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

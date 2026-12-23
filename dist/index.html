@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Fontecilla — Ingeniero en Optima Tech</title>
+  <meta name="description" content="Luis Fontecilla, Ingeniero en Optima Tech: redes e infraestructura desde 2018, con foco en Linux, cloud y automatización.">
+  <meta name="author" content="Luis Fontecilla">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://luisfontecilla.cl/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Luis Fontecilla">
+  <meta property="og:title" content="Luis Fontecilla — Ingeniero en Optima Tech">
+  <meta property="og:description" content="Luis Fontecilla, Ingeniero en Optima Tech: redes e infraestructura desde 2018, con foco en Linux, cloud y automatización.">
+  <meta property="og:url" content="https://luisfontecilla.cl/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Luis Fontecilla, inicio">
+        <span class="brand-mark" aria-hidden="true">LF<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul role="list">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="status-pill" href="#rol-actual"><span class="status-dot" aria-hidden="true"></span>Optima Tech</a>
+        <a class="contact-link" href="#contacto">Conversemos</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+<svg class="mark-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="mark-linux" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M12 2.2c-2.6 0-4.4 2-4.4 4.9 0 1.4.2 2.5-.1 3.4-.7 1.7-2.5 3.3-3.2 5.7-.6 2.1.3 3.9 2.2 4.3 1 .2 1.8.1 2.5-.4.8.7 1.9 1.1 3 1.1s2.2-.4 3-1.1c.7.5 1.5.6 2.5.4 1.9-.4 2.8-2.2 2.2-4.3-.7-2.4-2.5-4-3.2-5.7-.3-.9-.1-2-.1-3.4 0-2.9-1.8-4.9-4.4-4.9Zm0 7.3c-1.7 0-3 2-3 4.4s1.3 4.4 3 4.4 3-2 3-4.4-1.3-4.4-3-4.4ZM10.3 5.35a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm3.4 0a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Z"/>
+      <path fill="currentColor" d="M11 7.5h2l-1 1.9Zm-1.4 12.1c-.7.5-2.2.9-3.2.7-.8-.2-1-.8-.4-1.2.6-.4 1.7-.6 2.8-.6Zm4.8 0c.7.5 2.2.9 3.2.7.8-.2 1-.8.4-1.2-.6-.4-1.7-.6-2.8-.6Z"/>
+    </symbol>
+    <symbol id="mark-aws" viewBox="0 0 32 20">
+      <g fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4.8 5.15 C3.2 5.15 2.3 6.45 2.3 8.1 C2.3 9.75 3.2 11.05 4.8 11.05 C6.4 11.05 7.3 9.75 7.3 8.1 C7.3 6.45 6.4 5.15 4.8 5.15 Z M8.15 5.15 L8.15 11.1"/>
+        <path d="M11.55 5.1 L13.85 11.05 L16.1 5.5 L18.35 11.05 L20.65 5.1"/>
+        <path d="M29.65 5.95 C29.3 5.35 28.25 4.95 26.9 4.95 C25.25 4.95 24.05 5.65 24.05 6.7 C24.05 7.7 25.05 8.15 26.75 8.45 C28.5 8.75 29.8 9.2 29.8 10.2 C29.8 10.7 28.6 11.05 26.95 11.05 C25.4 11.05 24.4 10.65 24.15 9.95"/>
+        <path d="M5.4 14.7 C10.2 17.4 19.6 17.8 26.55 15.7"/>
+        <path d="M26.75 14.35 L29.65 15.35 L27.75 17.35"/>
+      </g>
+    </symbol>
+    <symbol id="mark-terraform" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M2.2 7.82 7.8 10.69V4.93L2.2 2.08Zm7 3.49 5.6 2.87V8.41l-5.6-2.84Zm7-2.93v5.77l5.6-2.87V5.54Zm-7 4.53 5.6 2.84v5.77l-5.6-2.87Z"/>
+    </symbol>
+    <symbol id="mark-docker" viewBox="0 0 24 24">
+      <g fill="currentColor">
+        <rect x="6.6" y="7.8" width="2.6" height="2.1" rx=".4"/>
+        <rect x="9.5" y="7.8" width="2.6" height="2.1" rx=".4"/>
+        <rect x="12.4" y="7.8" width="2.6" height="2.1" rx=".4"/>
+        <rect x="15.3" y="7.8" width="2.6" height="2.1" rx=".4"/>
+        <rect x="9.5" y="5.3" width="2.6" height="2.1" rx=".4"/>
+        <rect x="12.4" y="5.3" width="2.6" height="2.1" rx=".4"/>
+        <rect x="15.3" y="5.3" width="2.6" height="2.1" rx=".4"/>
+        <rect x="12.4" y="2.8" width="2.6" height="2.1" rx=".4"/>
+        <path fill-rule="evenodd" d="M2.4 11c0 0 .2 2.5 1.5 4.2 1.5 1.9 3.8 2.9 6.8 2.9h3.2c3.8 0 6.6-1.8 7.8-5.2.3-.9.5-1.9.5-2.7H2.4Zm6.3 2.4a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6Z"/>
+        <path d="M21 10.9c.3-1.5 1.1-2.8 2.2-3.6-.1 1.2.1 2.3.6 3.2.5-.2.9-.3 1.4-.3-.4 1.3-1.1 2.3-2 3-.2.9-.7 1.7-1.4 2.3-.5-.8-.8-1.7-.8-2.7Z"/>
+      </g>
+    </symbol>
+    <symbol id="mark-kubernetes" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="6.3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 8.9V2.4M14.4 10.1l5.1-4.1M15 12.7l6.4 1.4M13.3 14.8l2.8 5.8M10.7 14.8l-2.8 5.8M9 12.7l-6.4 1.4M9.6 10.1 4.5 6"/>
+    </symbol>
+    <symbol id="mark-microservicios" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 12 4.8 5.4M12 12l7.2-6.6M12 12l-7.2 6.6M12 12l7.2 6.6"/>
+      <circle cx="12" cy="12" r="2.7" fill="currentColor"/>
+      <g fill="currentColor">
+        <circle cx="4.8" cy="5.4" r="2.2"/>
+        <circle cx="19.2" cy="5.4" r="2.2"/>
+        <circle cx="4.8" cy="18.6" r="2.2"/>
+        <circle cx="19.2" cy="18.6" r="2.2"/>
+      </g>
+    </symbol>
+    <symbol id="mark-ccna" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 19V14M5.2 19V11M7.4 19V8M9.8 19V11M12 19V7M14.2 19V11M16.6 19V8M18.8 19V11M21 19V14"/>
+    </symbol>
+    <symbol id="mark-powershell" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M7.4 4h12.2l-2.9 16H4.5Zm1.7 4.8 1.3-1.1 4.5 3.6-4.5 3.6-1.3-1.1 3.2-2.5Zm3.5 5.6h4.6l-.5 1.6h-4.6Z"/>
+    </symbol>
+    <symbol id="mark-python" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M6.4 2.2h11.2c1.2 0 2.2 1 2.2 2.2v9.8c0 1.2-1 2.2-2.2 2.2h-1.7c-1.2 0-2.2-1-2.2-2.2V8.4H6.4C5 8.4 4.2 7.3 4.2 6V4.4c0-1.2 1-2.2 2.2-2.2Zm2 2.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/>
+      <path fill="currentColor" fill-rule="evenodd" transform="rotate(180 12 12)" d="M6.4 2.2h11.2c1.2 0 2.2 1 2.2 2.2v9.8c0 1.2-1 2.2-2.2 2.2h-1.7c-1.2 0-2.2-1-2.2-2.2V8.4H6.4C5 8.4 4.2 7.3 4.2 6V4.4c0-1.2 1-2.2 2.2-2.2Zm2 2.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/>
+    </symbol>
+    <symbol id="mark-odoo" viewBox="0 0 32 18">
+      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="5.2" cy="10.6" r="3"/>
+        <circle cx="13.2" cy="10.6" r="3"/>
+        <path d="M16.2 3.4v10.2"/>
+        <circle cx="21.2" cy="10.6" r="3"/>
+        <circle cx="27.6" cy="10.6" r="2.8"/>
+      </g>
+    </symbol>
+    <symbol id="mark-mcp" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="8.8" cy="12" rx="5.8" ry="4.3"/>
+        <ellipse cx="15.2" cy="12" rx="5.8" ry="4.3"/>
+      </g>
+    </symbol>
+    <symbol id="mark-ansible" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9.2"/>
+        <path d="M8.1 16.4 12 7.4l3.9 9M9.7 13.1h5.1"/>
+      </g>
+    </symbol>
+    <symbol id="mark-rust" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="6.4"/>
+        <path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.4 5.4l1.9 1.9M16.7 16.7l1.9 1.9M18.6 5.4l-1.9 1.9M7.3 16.7l-1.9 1.9"/>
+        <path d="M9.6 16.3V7.9h3a2.4 2.4 0 0 1 0 4.8h-3M12.6 12.7l2.3 3.6"/>
+      </g>
+    </symbol>
+    <symbol id="mark-bash" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2.8" y="4.2" width="18.4" height="15.6" rx="2.8"/>
+        <path d="M6.8 9.4 9.7 12l-2.9 2.6M12.2 14.6h4.6"/>
+      </g>
+    </symbol>
+    <symbol id="mark-github-actions" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M18.2 6.1A8.3 8.3 0 1 0 20.1 15.1"/>
+      <circle cx="18.2" cy="6.1" r="1.5" fill="currentColor"/>
+      <path fill="currentColor" d="M10 8.9v6.2l5.4-3.1Z"/>
+    </symbol>
+    <symbol id="mark-neutral" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
+    </symbol>
+    <symbol id="mark-service-harness" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8.8" y="8.8" width="6.4" height="6.4" rx="1.6"/>
+        <path d="M12 8.8V4.4M15.2 12h4.4M12 15.2v4.4M8.8 12H4.4"/>
+        <circle cx="12" cy="3" r="1.4"/>
+        <circle cx="21" cy="12" r="1.4"/>
+        <circle cx="12" cy="21" r="1.4"/>
+        <circle cx="3" cy="12" r="1.4"/>
+      </g>
+    </symbol>
+    <symbol id="mark-service-devops" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 12c-1.9-2.9-3.8-4.4-5.7-4.4a4.4 4.4 0 0 0 0 8.8c1.9 0 3.8-1.5 5.7-4.4Zm0 0c1.9-2.9 3.8-4.4 5.7-4.4a4.4 4.4 0 0 1 0 8.8c-1.9 0-3.8-1.5-5.7-4.4Z"/>
+    </symbol>
+    <symbol id="mark-service-infraestructura" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5" y="3" width="14" height="18" rx="2.2"/>
+        <path d="M5 9h14M5 15h14M8.2 6h.01M8.2 12h.01M8.2 18h.01M12 6h4M12 12h4M12 18h4"/>
+      </g>
+    </symbol>
+    <symbol id="mark-service-paginas-web" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2.5" y="4" width="19" height="16" rx="2.6"/>
+        <path d="M2.5 8.4h19M5.6 6.2h.01M8 6.2h.01"/>
+        <path d="M9 12.2 6.8 14.3 9 16.4M15 12.2l2.2 2.1L15 16.4M12.9 11.5l-1.8 5.6"/>
+      </g>
+    </symbol>
+    <symbol id="mark-service-aplicaciones" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="6.2" rx="7" ry="2.9"/>
+        <path d="M5 6.2v11.6c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9V6.2"/>
+        <path d="M5 12c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9"/>
+      </g>
+    </symbol>
+    <symbol id="mark-service-cloud" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7.3 18.4h9.5a4 4 0 0 0 .7-7.9 5.7 5.7 0 0 0-10.9-1.2 4.6 4.6 0 0 0 .7 9.1Z"/>
+        <circle cx="12" cy="12.5" r="1.7"/>
+        <path d="M8.8 16.6c.3-1.7 1.5-2.6 3.2-2.6s2.9.9 3.2 2.6"/>
+      </g>
+    </symbol>
+    <symbol id="mark-service-sistemas" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3.2" y="3.8" width="17.6" height="4.8" rx="1.5"/>
+        <rect x="3.2" y="9.6" width="17.6" height="4.8" rx="1.5"/>
+        <rect x="3.2" y="15.4" width="17.6" height="4.8" rx="1.5"/>
+        <path d="M6.5 6.2h.01M6.5 12h.01M6.5 17.8h.01M10 6.2h7M10 12h7M10 17.8h7"/>
+      </g>
+    </symbol>
+    <symbol id="mark-service-ciberseguridad" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2.8 19 5.6v5.7c0 4.4-3 7.8-7 9.8-4-2-7-5.4-7-9.8V5.6Z"/>
+        <path d="M8.6 12.1l2.3 2.4 4.5-4.9"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title"><span class="hero-line">Luis</span> <span class="hero-line">Fontecilla<span class="hero-dot">.</span></span></h1>
+          <p class="hero-tagline">Redes, Linux y cloud · Santiago, Chile</p>
+          <p class="hero-lead">Mantengo redes y sistemas en funcionamiento, resuelvo incidentes y hoy profundizo mi trabajo en automatización, contenedores y nube.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experiencia">Ver trayectoria <svg class="icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M9 3v11M4.5 9.5 9 14l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="button button-secondary" href="#contacto">Conversemos</a>
+          </div>
+          <ul class="hero-meta" role="list" aria-label="Perfiles y ubicación">
+            <li>
+              <a class="meta-link" href="https://github.com/lufecito" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.71-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" fill="currentColor"/></svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a class="meta-link" href="https://www.linkedin.com/in/luis-felipe-fontecilla-pizarro-3aa47830a/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect x=".5" y=".5" width="19" height="19" rx="4" fill="currentColor"/><circle cx="5.4" cy="6.1" r="1.5" fill="#FFFFFF"/><rect x="4.1" y="8.6" width="2.6" height="7" fill="#FFFFFF"/><path d="M8.6 8.6h2.5v1c.4-.7 1.3-1.2 2.4-1.2 2 0 3 1.3 3 3.5v3.7h-2.6v-3.3c0-1-.4-1.6-1.2-1.6s-1.4.6-1.4 1.6v3.3H8.6z" fill="#FFFFFF"/></svg>
+                LinkedIn
+              </a>
+            </li>
+            <li class="meta-divider" aria-hidden="true"></li>
+            <li class="meta-location">
+              <svg class="icon" width="18" height="20" viewBox="0 0 18 24" aria-hidden="true" focusable="false"><path d="M9 .5C4.4.5.5 4.3.5 8.9 .5 15 9 23.5 9 23.5S17.5 15 17.5 8.9C17.5 4.3 13.6.5 9 .5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              Santiago, Chile
+            </li>
+          </ul>
+        </div>
+        <figure class="hero-visual">
+          <span class="hero-glow" aria-hidden="true"></span>
+          <img src="images/hero-network.svg" width="792" height="700" alt="Escena isométrica de una arquitectura de red: placas de servidor apiladas bajo una nube, conectadas a nodos de escudo, terminal, servidores y grafo de red." decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section" aria-label="Sobre mí">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <div class="about-author">
+              <figure class="about-avatar">
+                <a class="about-avatar-link" href="https://github.com/lufecito" target="_blank" rel="noopener noreferrer" aria-label="Ver el perfil de GitHub de Luis Fontecilla, @lufecito, en una pestaña nueva">
+                  <img src="images/luis-fontecilla.webp" width="256" height="256" alt="Retrato de Luis Fontecilla, profesional de redes, Linux y cloud, tomado de su perfil de GitHub." decoding="async">
+                </a>
+              </figure>
+              <p class="about-greeting">Hola, soy <strong>Luis Fontecilla</strong></p>
+            </div>
+          </div>
+          <div class="section-body">
+            <p class="about-intro"><strong>Trabajo como Ingeniero en Optima Tech.</strong> Gestiono entornos de distintos clientes, desde sus redes y servidores hasta sus plataformas en la nube.</p>
+            <p>Trabajo en redes e infraestructura desde 2018. A lo largo de mi trayectoria he dado soporte técnico en terreno, instalado y reparado redes FTTx y atendido incidentes de conectividad, con foco en el diagnóstico de fallas y la continuidad operativa. Hoy pongo el foco en la automatización, los contenedores, DevOps y la nube.</p>
+            <p class="about-closing">En este sitio reúno las áreas en las que trabajo, lo que hago día a día en Optima Tech y las formas de contactarme.</p>
+          </div>
+        </div>
+        <div class="about-signature">
+          <div class="about-identity">
+            <p class="about-focus">Mi foco actual: automatización, contenedores, DevOps y nube, sin perder de vista la operación diaria.</p>
+            <ul class="about-badges" role="list" aria-label="Herramientas que uso a diario">
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-bash"></use></svg>Bash</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-python"></use></svg>Python</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-github-actions"></use></svg>GitHub Actions</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-docker"></use></svg>Docker</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-kubernetes"></use></svg>Kubernetes</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark badge-mark-wide" width="26" height="16" viewBox="0 0 32 20" aria-hidden="true" focusable="false"><use href="#mark-aws"></use></svg>AWS</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-terraform"></use></svg>Terraform</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-ansible"></use></svg>Ansible</a></li>
+              <li><a class="about-badge" href="#tecnologias"><svg class="badge-mark" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-rust"></use></svg>Rust</a></li>
+            </ul>
+          </div>
+          <a class="about-handle" href="https://github.com/lufecito" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub de Luis Fontecilla, @lufecito">
+            <svg class="icon" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.71-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" fill="currentColor"/></svg>
+            <span>@lufecito</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <h2 id="experience-title" class="section-title">Experiencia</h2>
+          </div>
+          <div class="section-body">
+            <p>En Optima Tech trabajo como Ingeniero para distintos clientes. Administro consolas Google y Microsoft, mantengo equipos y servidores, despliego sitios web y automatizo procesos; además me hago cargo de la infraestructura de red y de la ciberseguridad.</p>
+          </div>
+        </div>
+        <ol class="career-timeline" aria-label="Trayectoria profesional">
+          <li class="career-entry">
+            <div class="career-when">
+              <p class="career-period"><time datetime="2026-06">junio de 2026</time> – actualidad</p>
+              <p class="career-place">Gran Santiago, Chile</p>
+            </div>
+            <div class="career-what">
+              <p class="career-company">Grupo de Soporte Informático Optima Tech SpA</p>
+              <h3 class="career-role">Network &amp; Infrastructure Engineer</h3>
+              <a class="text-link career-detail-link" href="#rol-actual">Ver responsabilidades y contacto <svg class="icon" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="career-entry">
+            <div class="career-when">
+              <p class="career-period"><time datetime="2023-04">abril de 2023</time> – <time datetime="2026-03">marzo de 2026</time></p>
+              <p class="career-place">Región Metropolitana de Santiago, Chile</p>
+            </div>
+            <div class="career-what">
+              <p class="career-company">Telefónica Chile S.A.</p>
+              <h3 class="career-role">Especialista Técnico Senior</h3>
+            </div>
+          </li>
+          <li class="career-entry">
+            <div class="career-when">
+              <p class="career-period"><time datetime="2020-12">diciembre de 2020</time> – <time datetime="2023-03">marzo de 2023</time></p>
+              <p class="career-place">Región Metropolitana de Santiago, Chile</p>
+            </div>
+            <div class="career-what">
+              <p class="career-company">Zener Austral Ltda.</p>
+              <h3 class="career-role">Técnico Servicios Privados</h3>
+              <p class="career-note">Soporte técnico en terreno, instalación y reparación de redes FTTx y soporte técnico de cobre para empresas.</p>
+            </div>
+          </li>
+          <li class="career-entry">
+            <div class="career-when">
+              <p class="career-period"><time datetime="2019-11">noviembre de 2019</time> – <time datetime="2020-11">noviembre de 2020</time></p>
+            </div>
+            <div class="career-what">
+              <p class="career-company">Fontecilla Telecom E.I.R.L.</p>
+              <h3 class="career-role">Fundador</h3>
+              <p class="career-note">Cableado estructurado, CCTV, fibra óptica e instalación y mantenimiento de redes LAN privadas.</p>
+            </div>
+          </li>
+          <li class="career-entry">
+            <div class="career-when">
+              <p class="career-period"><time datetime="2018-06">junio de 2018</time> – <time datetime="2019-11">noviembre de 2019</time></p>
+              <p class="career-place">Gran Santiago, Chile</p>
+            </div>
+            <div class="career-what">
+              <p class="career-company">Mi Fibra / Makronet</p>
+              <h3 class="career-role">Técnico de redes</h3>
+              <p class="career-note">Soporte técnico en MiFibra/Makronet.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="career-more">
+          <a class="text-link" href="https://www.linkedin.com/in/luis-felipe-fontecilla-pizarro-3aa47830a/" target="_blank" rel="noopener noreferrer">Ver trayectoria en LinkedIn <svg class="icon" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </p>
+
+        <article id="rol-actual" class="role-card" aria-labelledby="role-title">
+          <header class="role-header">
+            <div class="role-identity">
+              <h3 id="role-title" class="role-title">Ingeniero en Optima Tech</h3>
+              <p class="role-company">Somos una empresa de Outsourcing TI en Chile</p>
+            </div>
+            <div class="role-links">
+              <a class="text-link" href="https://optimatech.cl/" target="_blank" rel="noopener noreferrer">Visitar Optima Tech <svg class="icon" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="text-link" href="mailto:lfontecilla@optimatech.cl"><svg class="icon" width="17" height="17" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><rect x="1.5" y="3.5" width="15" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m2.5 5 6.5 5 6.5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>lfontecilla@optimatech.cl</a>
+            </div>
+          </header>
+          <div class="role-body">
+            <h4 class="role-list-title">Responsabilidades y áreas de trabajo</h4>
+            <ul class="check-list" role="list">
+          <li class="check-item"><span class="check-mark" aria-hidden="true"></span><span>Administración de consolas Google y Microsoft.</span></li>
+          <li class="check-item"><span class="check-mark" aria-hidden="true"></span><span>Optimización y mantenimiento de equipos Windows, macOS y Linux.</span></li>
+          <li class="check-item"><span class="check-mark" aria-hidden="true"></span><span>Administración de servidores.</span></li>
+          <li class="check-item"><span class="check-mark" aria-hidden="true"></span><span>Desarrollo y despliegue de páginas web con CI/CD.</span></li>
+          <li class="check-item"><span class="check-mark" aria-hidden="true"></span><span>Infraestructura de red.</span></li>
+          <li class="check-item"><span class="check-mark" aria-hidden="true"></span><span>Ciberseguridad.</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="especialidades" class="section" aria-labelledby="specializations-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <h2 id="specializations-title" class="section-title">Especialidades</h2>
+          </div>
+          <div class="section-body">
+            <p>Servicios técnicos para empresas: desde la operación diaria de redes, sistemas y nube hasta el desarrollo de páginas web, aplicaciones y entornos de IA.</p>
+          </div>
+        </div>
+        <div class="service-chapters">
+        <article id="harness" class="harness-highlight" aria-labelledby="harness-title">
+          <div class="service-copy">
+            <h3 id="harness-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-harness"></use></svg><span class="service-title-text">Harness agénticos a medida para empresas</span></h3>
+            <p class="service-lead">Diseño entornos de IA para cada rol de la empresa. Según las tareas de cada cargo, defino qué habilidades (skills) necesita el agente, a qué sistemas se conecta mediante servidores MCP y qué herramientas (tools) puede usar.</p>
+            <p class="service-example">Por ejemplo: un agente de soporte puede consultar tickets, mientras que uno de operaciones revisa el estado de los servicios.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu equipo <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Harness agénticos a medida para empresas">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Skills</span>
+                <span class="tech-area">Habilidades que el agente necesita para las tareas propias de cada cargo.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Cada skill reúne instrucciones, criterios y pasos verificables para una tarea concreta. Se versiona y se prueba como cualquier otro componente antes de habilitarla para un rol.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">MCP</span>
+                <span class="tech-area">Servidores que conectan al agente con los sistemas que ya usa la empresa.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Un servidor MCP expone de forma controlada las operaciones de un sistema —consultas, lecturas o acciones— y delimita qué puede hacer el agente con cada una. Así la integración no depende de copiar datos entre herramientas.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Tools</span>
+                <span class="tech-area">Herramientas y acciones concretas que el agente puede ejecutar.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Las tools definen acciones acotadas, con permisos y validaciones: crear un ticket, consultar un estado o preparar un cambio. El alcance se define por rol y se revisa antes de exponer acciones sensibles.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="devops" class="service-chapter" aria-labelledby="devops-title">
+          <div class="service-copy">
+            <h3 id="devops-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-devops"></use></svg><span class="service-title-text">DevOps</span></h3>
+            <p class="service-lead">Llevo aplicaciones ya listas a producción y mantengo la plataforma donde corren: automatizo el despliegue con CI/CD, aplico optimización de recursos y rendimiento, endurezco la seguridad y administro la infraestructura en la nube como código.</p>
+            <p class="service-example">Por ejemplo: un pipeline que construye la imagen de una aplicación, ejecuta las pruebas y la despliega en un entorno de staging antes de liberar a producción.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu infraestructura <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de DevOps">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">CI/CD</span>
+                <span class="tech-area">Pipelines reproducibles para construir, probar y desplegar aplicaciones ya listas.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Automatizo la integración y la entrega continua con etapas de build, pruebas y despliegue progresivo. Cada cambio queda trazado y puede revertirse sin repetir el proceso a mano.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Infraestructura como código</span>
+                <span class="tech-area">Terraform y Ansible para crear y mantener entornos en AWS sobre servidores Linux.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Defino redes, cómputo, almacenamiento y permisos en Terraform, y configuro servidores Linux con Ansible. La infraestructura queda versionada, revisable y reproducible entre entornos; los contenedores con Docker y Kubernetes completan el despliegue.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Optimización y hardening</span>
+                <span class="tech-area">Ajuste de recursos, rendimiento y seguridad en contenedores y servidores Linux.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Reviso límites de CPU y memoria, escalado, imágenes base, usuarios, puertos expuestos y manejo de secretos. Endurecer la configuración reduce la superficie de ataque y hace más predecible el costo operativo.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="infraestructura-y-networking" class="service-chapter" aria-labelledby="infraestructura-y-networking-title">
+          <div class="service-copy">
+            <h3 id="infraestructura-y-networking-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-infraestructura"></use></svg><span class="service-title-text">Infraestructura y Networking</span></h3>
+            <p class="service-lead">Ordenamiento de racks, cableado estructurado, puntos de acceso, switches, firewalls y monitoreo. Experiencia en Cisco, UniFi, Palo Alto y Huawei. También diseño y opero la red que conecta los equipos de cada entorno, con foco en la estabilidad y el diagnóstico de incidentes.</p>
+            <p class="service-example">Por ejemplo: ordenar un rack, etiquetar el cableado estructurado de una sucursal y configurar switches, puntos de acceso y firewall con monitoreo centralizado.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu red <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Infraestructura y Networking">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Racks y cableado estructurado</span>
+                <span class="tech-area">Ordenamiento de racks, gestión de cableado, etiquetado y buenas prácticas de instalación.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Organizo equipos, energía y cableado desde el gabinete hasta el puesto de trabajo: patcheo, peinado, etiquetado y separación de tomas. Un rack ordenado simplifica el diagnóstico y reduce el tiempo de intervención.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Switches, AP y firewalls</span>
+                <span class="tech-area">Configuración de switches, puntos de acceso y firewalls según el diseño de la red y sus políticas.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Configuro VLAN, enlaces troncales, segmentación, roaming de puntos de acceso (AP) y reglas de firewall. Trabajo con equipos Cisco, UniFi, Palo Alto y Huawei; la mención de estas marcas describe experiencia operativa, no certificaciones formales.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Monitoreo y diagnóstico</span>
+                <span class="tech-area">Monitoreo de disponibilidad y eventos de red para diagnosticar fallas con evidencia.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Observo enlaces, equipos y servicios críticos, centralizo alertas y correlaciono eventos para ubicar la causa de un incidente. Cada intervención queda documentada para mantener la continuidad operativa.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="paginas-web" class="service-chapter" aria-labelledby="paginas-web-title">
+          <div class="service-copy">
+            <h3 id="paginas-web-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-paginas-web"></use></svg><span class="service-title-text">Páginas web</span></h3>
+            <p class="service-lead">Desarrollo sitios y páginas corporativas con HTML semántico, CSS responsivo y buenas prácticas de rendimiento y SEO técnico, desde el diseño hasta la publicación.</p>
+            <p class="service-example">Por ejemplo: una página de presentación para una empresa, con contenido claro, navegación accesible y carga rápida en móvil.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu sitio <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Páginas web">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">HTML semántico y accesibilidad</span>
+                <span class="tech-area">Estructura clara, jerarquía de encabezados y componentes accesibles por teclado.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Uso HTML semántico y atributos ARIA solo cuando aportan significado, cuidando foco visible, contraste y etiquetas descriptivas. El resultado funciona con lector de pantalla, teclado y distintos tamaños de pantalla.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">CSS responsivo y rendimiento</span>
+                <span class="tech-area">Diseño fluido para móvil, tablet y escritorio, con recursos livianos y sin dependencias innecesarias.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Construyo con CSS moderno, puntos de corte definidos por el contenido y activos locales optimizados. Evito JavaScript y librerías cuando no son necesarios para que la página sea rápida y fácil de mantener.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">SEO técnico y entrega</span>
+                <span class="tech-area">Metadatos, sitemap, robots y publicación mediante CI/CD.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Cuido título, descripción, URLs canónicas, Open Graph, sitemap.xml y robots.txt, además de la estructura de enlaces. La entrega incluye despliegue reproducible con CI/CD y verificación de enlaces y recursos.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="aplicaciones" class="service-chapter" aria-labelledby="aplicaciones-title">
+          <div class="service-copy">
+            <h3 id="aplicaciones-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-aplicaciones"></use></svg><span class="service-title-text">Aplicaciones con backend</span></h3>
+            <p class="service-lead">Construyo aplicaciones completas: interfaz, API, base de datos y microservicios cuando el dominio lo justifica, con contratos claros y despliegue automatizado.</p>
+            <p class="service-example">Por ejemplo: una aplicación interna de gestión de inventario con autenticación, API propia y una base de datos transaccional.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu aplicación <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Aplicaciones con backend">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Frontend y API</span>
+                <span class="tech-area">Interfaz de usuario, consumo de API y validaciones en ambos extremos.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">La interfaz se comunica con una API definida por contratos explícitos, con manejo de errores, estados de carga y autenticación. El frontend no asume reglas que solo valida el servidor.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Microservicios</span>
+                <span class="tech-area">Servicios independientes con contratos versionados y propiedad de datos definida.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Cuando el dominio lo justifica, separo capacidades en servicios desplegables de forma independiente: cada servicio conserva la propiedad de datos de su dominio, expone contratos versionados (REST o eventos) y la comunicación entre servicios se hace mediante mensajería o llamadas sincrónicas controladas. Cada uno mantiene su propio pipeline de despliegue y su base de datos, evitando el acoplamiento por tablas compartidas.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Base de datos y despliegue</span>
+                <span class="tech-area">Modelo de datos, migraciones versionadas y publicación automatizada por entorno.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Diseño esquemas relacionales o documentales según el caso, con migraciones reproducibles, índices y respaldo antes de cada cambio relevante. La aplicación se empaqueta en contenedores o artefactos reproducibles y se despliega mediante CI/CD, con configuración y secretos inyectados por entorno.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="cloud-administracion" class="service-chapter" aria-labelledby="cloud-administracion-title">
+          <div class="service-copy">
+            <h3 id="cloud-administracion-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-cloud"></use></svg><span class="service-title-text">Cloud &amp; Administration</span></h3>
+            <p class="service-lead">Administro consolas Google y Microsoft, entornos cloud y servidores en operación, manteniendo identidades, correo, accesos y servicios funcionando.</p>
+            <p class="service-example">Por ejemplo: gestionar usuarios y permisos en Google Workspace y Microsoft 365, revisar altas y bajas y ordenar las consolas de cada cliente.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu administración <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Cloud &amp; Administration">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Google Workspace y Microsoft 365</span>
+                <span class="tech-area">Administración de identidades, correo, grupos, permisos y políticas de las suites de oficina.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Gestiono cuentas, grupos, unidades organizativas, correo y colaboración en Google Workspace y Microsoft 365, aplicando permisos por rol y revisando accesos periódicamente. Las altas y bajas se ejecutan de forma ordenada para no dejar cuentas activas innecesarias.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Entornos cloud y servidores</span>
+                <span class="tech-area">Operación de plataformas en la nube y servidores en producción.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Doy soporte y mantenimiento a servidores y servicios cloud, revisando disponibilidad, capacidad, respaldos y actualizaciones. Los cambios se documentan para mantener el entorno entendible.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Usuarios y soporte</span>
+                <span class="tech-area">Atención de solicitudes de cuentas, accesos y configuración.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Atiendo solicitudes de cuentas, accesos y configuración, con diagnóstico inicial y registro del incidente. Cuando el caso excede el alcance, se deriva con la información necesaria.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="sistemas" class="service-chapter" aria-labelledby="sistemas-title">
+          <div class="service-copy">
+            <h3 id="sistemas-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-sistemas"></use></svg><span class="service-title-text">Systems Engineering</span></h3>
+            <p class="service-lead">Optimizo y mantengo equipos Windows, macOS y Linux y administro servidores para que sigan disponibles, actualizados y documentados.</p>
+            <p class="service-example">Por ejemplo: estandarizar la configuración de equipos de trabajo, automatizar tareas de mantenimiento y revisar la salud de un servidor.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tus equipos <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Systems Engineering">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Windows, macOS y Linux</span>
+                <span class="tech-area">Instalación, configuración, actualización y soporte de sistemas operativos.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Estandarizo imágenes y configuraciones, gestiono actualizaciones y resuelvo fallas de sistema, aplicaciones y dispositivos. Las tareas repetitivas se automatizan con scripts y herramientas nativas.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Servidores</span>
+                <span class="tech-area">Administración de servidores, servicios, almacenamiento y respaldos.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Superviso servicios críticos, espacio, actualizaciones y tareas programadas, y verifico que los respaldos existan y puedan restaurarse. Documento la configuración y los cambios de cada servidor.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Automatización y scripting</span>
+                <span class="tech-area">PowerShell, Bash y Python para tareas repetitivas de administración.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Automatizo inventario, altas, respaldos, limpieza y verificaciones con scripts versionados. Lo que se ejecuta a mano una y otra vez se convierte en un proceso repetible y auditable.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        <article id="ciberseguridad" class="service-chapter" aria-labelledby="ciberseguridad-title">
+          <div class="service-copy">
+            <h3 id="ciberseguridad-title" class="service-title"><svg class="service-mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-service-ciberseguridad"></use></svg><span class="service-title-text">Cybersecurity</span></h3>
+            <p class="service-lead">Aplico controles de seguridad en los entornos que administro: accesos, superficie de exposición, configuraciones y respuesta ante incidentes.</p>
+            <p class="service-example">Por ejemplo: revisar permisos, desactivar servicios innecesarios, segmentar la red y documentar el procedimiento ante una incidencia.</p>
+            <a class="service-link" href="#contacto">Conversemos sobre tu seguridad <svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <ul class="service-parts" role="list" aria-label="Capacidades de Cybersecurity">        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Accesos e identidad</span>
+                <span class="tech-area">Control de permisos, cuentas privilegiadas y autenticación.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Reviso quién accede a qué, elimino permisos innecesarios y recomiendo autenticación multifactor en cuentas críticas. El privilegio mínimo se aplica por rol y se revisa cuando cambian las funciones.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Superficie de exposición</span>
+                <span class="tech-area">Revisión de puertos, servicios, configuraciones y actualizaciones.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Inventarío servicios expuestos, reviso configuraciones inseguras y mantengo actualizaciones al día. En redes, la segmentación y las reglas de firewall limitan el movimiento lateral.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name">Incidentes y continuidad</span>
+                <span class="tech-area">Detección, contención, respaldo y documentación de incidentes.</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Ante una incidencia sigo un orden: identificar, contener, erradicar y recuperar, dejando registro de lo ocurrido. Los respaldos y procedimientos de recuperación se prueban para reducir el tiempo de interrupción.</p>
+            </div>
+          </details>
+        </li>
+</ul>
+        </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="section" aria-labelledby="technologies-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-heading">
+            <h2 id="technologies-title" class="section-title">Ecosistema tecnológico</h2>
+          </div>
+          <div class="section-body">
+            <p>Herramientas y tecnologías que uso en el día a día, desde redes y servidores hasta automatización y nube.</p>
+            <p class="section-note">La mención de estas tecnologías no acredita nivel de dominio ni certificación formal.</p>
+          </div>
+        </div>
+        <ul class="tech-grid" role="list">
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-linux"></use></svg>Linux</span>
+                <span class="tech-area">Sistemas operativos y servidores</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Sistema operativo base para servidores, contenedores y automatización. Administro servicios, permisos, paquetes y tareas programadas desde la línea de comandos.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark tech-mark-wide aws-wide" width="40" height="25" viewBox="0 0 32 20" aria-hidden="true" focusable="false"><use href="#mark-aws"></use></svg>AWS</span>
+                <span class="tech-area">Nube</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Nube pública para cómputo, almacenamiento, redes y servicios administrados. Diseño y mantengo recursos definidos como infraestructura, con foco en permisos y costo.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-terraform"></use></svg>Terraform</span>
+                <span class="tech-area">Infraestructura como código</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Infraestructura como código para declarar, versionar y reproducir recursos en la nube desde archivos revisables.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-docker"></use></svg>Docker</span>
+                <span class="tech-area">Contenedores</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Empaquetado de aplicaciones y sus dependencias en imágenes reproducibles que se ejecutan igual en desarrollo y producción.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-kubernetes"></use></svg>Kubernetes</span>
+                <span class="tech-area">Orquestación de contenedores</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Orquestación de contenedores para desplegar, escalar y recuperar servicios mediante manifiestos declarativos.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-microservicios"></use></svg>Microservicios</span>
+                <span class="tech-area">Arquitectura de aplicaciones</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Arquitectura que separa el dominio en servicios autónomos con contratos y despliegues independientes; se justifica cuando el equipo, el escalado o los ciclos de entrega lo requieren.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-ccna"></use></svg>CCNA</span>
+                <span class="tech-area">Redes</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note">Mención en el perfil; no equivale a certificación formal.</p>
+              <p class="tech-detail">Conocimientos de fundamentos de redes: direccionamiento, conmutación, enrutamiento y resolución de problemas de conectividad.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-powershell"></use></svg>PowerShell</span>
+                <span class="tech-area">Automatización y administración</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Automatización de administración en Windows: inventario, usuarios, servicios, archivos y tareas repetitivas mediante scripts.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-python"></use></svg>Python</span>
+                <span class="tech-area">Desarrollo y automatización</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Lenguaje para automatizar tareas, consumir APIs, procesar datos y construir herramientas internas y servicios pequeños.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark tech-mark-wide" width="30" height="17" viewBox="0 0 32 18" aria-hidden="true" focusable="false"><use href="#mark-odoo"></use></svg>Odoo</span>
+                <span class="tech-area">Plataforma de gestión y desarrollo</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Plataforma de gestión empresarial y desarrollo sobre Python; personalización de módulos, modelos de datos y flujos de negocio.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-mcp"></use></svg>MCP</span>
+                <span class="tech-area">Tecnología emergente</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Protocolo para que agentes de IA accedan de forma controlada a herramientas y datos de sistemas externos mediante servidores dedicados.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-ansible"></use></svg>Ansible</span>
+                <span class="tech-area">Gestión de configuración y automatización</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Automatizo la configuración de servidores Linux con inventarios y playbooks repetibles, para mantener cada entorno versionado y consistente.</p>
+            </div>
+          </details>
+        </li>
+
+        <li class="tech-item">
+          <details class="tech-details">
+            <summary class="tech-summary">
+              <span class="tech-head">
+                <span class="tech-name"><svg class="tech-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#mark-rust"></use></svg>Rust</span>
+                <span class="tech-area">Desarrollo de sistemas</span>
+              </span>
+              <span class="tech-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="tech-body">
+              <p class="tech-note"></p>
+              <p class="tech-detail">Lenguaje compilado para construir herramientas de sistemas; este mismo sitio se genera con un constructor estático propio en Rust que compila contenido TOML y plantillas HTML.</p>
+            </div>
+          </details>
+        </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section-contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <h2 id="contact-title" class="section-title">Hablemos</h2>
+            <p class="contact-intro">Estoy abierto a conversaciones sobre tecnología, redes e infraestructura: puedes escribirme por LinkedIn o WhatsApp. Si tu consulta es comercial, el canal correspondiente es Optima Tech.</p>
+            <a class="whatsapp-button" href="https://wa.me/56958824271" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" fill="currentColor"/></svg>
+              <span>Escríbeme por WhatsApp</span>
+            </a>
+            <p class="contact-location">
+              <svg class="icon" width="16" height="18" viewBox="0 0 18 24" aria-hidden="true" focusable="false"><path d="M9 .5C4.4.5.5 4.3.5 8.9 .5 15 9 23.5 9 23.5S17.5 15 17.5 8.9C17.5 4.3 13.6.5 9 .5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Ubicación: Santiago, Chile</span>
+            </p>
+          </div>
+          <div class="contact-channels">
+            <a class="channel-card channel-card-primary" href="https://www.linkedin.com/in/luis-felipe-fontecilla-pizarro-3aa47830a/" target="_blank" rel="noopener noreferrer">
+              <h3 class="channel-title">Escribir por LinkedIn <svg class="icon" width="17" height="17" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+              <p class="channel-text">Oportunidades profesionales, consultas técnicas e intercambio con la comunidad.</p>
+            </a>
+            <a class="channel-card" href="https://optimatech.cl/" target="_blank" rel="noopener noreferrer">
+              <h3 class="channel-title">Visitar Optima Tech <svg class="icon" width="17" height="17" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+              <p class="channel-text">Servicios y colaboraciones comerciales a través de Optima Tech, empresa de outsourcing TI.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="Luis Fontecilla, inicio">
+          <span class="brand-mark" aria-hidden="true">LF<span class="brand-dot">.</span></span>
+        </a>
+        <p class="footer-note">Luis Fontecilla · Santiago, Chile</p>
+      </div>
+      <p class="footer-role"><a href="#rol-actual">Ingeniero en Optima Tech</a></p>
+      <ul class="footer-links" role="list">
+        <li><a href="https://github.com/lufecito" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/luis-felipe-fontecilla-pizarro-3aa47830a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#inicio">Volver arriba</a></li>
+      </ul>
+      <div class="footer-legal">
+        <details id="terminos" class="legal-item">
+          <summary class="legal-summary">
+            <span>Términos y condiciones</span>
+            <svg class="legal-indicator" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M4.5 7 9 11.5 13.5 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="legal-body">
+            <p>Este sitio es un portafolio informativo de Luis Fontecilla, profesional de TI en Chile. Reúne su experiencia, sus áreas de trabajo y formas de contacto; no es una tienda en línea ni un portal de servicios de Optima Tech.</p>
+            <h3 class="legal-heading">Uso del sitio</h3>
+            <p>Puedes visitar el sitio y usar sus enlaces internos para conocer la trayectoria y los servicios descritos. No debes alterar el sitio, interferir con su disponibilidad ni presentar su contenido como propio o de forma que induzca a error.</p>
+            <h3 class="legal-heading">Servicios y presupuestos</h3>
+            <p>Las descripciones de servicios son referencias generales y no constituyen una oferta vinculante ni generan un contrato automático. El alcance, las entregas, los plazos y los honorarios de cualquier trabajo se acuerdan por separado, en las condiciones que las partes pacten. El rol de Ingeniero corresponde a Optima Tech y no al sitio; las consultas comerciales se canalizan a través de Optima Tech y sus propios términos.</p>
+            <h3 class="legal-heading">Contenido y marcas</h3>
+            <p>Los textos, el diseño y los recursos propios de este sitio pertenecen a su autor, salvo indicación distinta. Las marcas, logotipos y nombres de terceros mencionados o representados pertenecen a sus titulares y se usan solo con fines descriptivos o informativos, sin que ello implique patrocinio, certificación ni sociedad. Se aplican los derechos que correspondan según la normativa vigente.</p>
+            <h3 class="legal-heading">Sitios externos</h3>
+            <p>Los enlaces a GitHub, LinkedIn, WhatsApp, Optima Tech y el correo corporativo te llevan a sitios o servicios externos que se rigen por sus propios términos, políticas y medidas de seguridad. No mantengo control sobre su disponibilidad ni su contenido; revisa esas condiciones antes de usarlos.</p>
+            <h3 class="legal-heading">Actualizaciones y consultas</h3>
+            <p>Estos términos pueden actualizarse para reflejar cambios en el sitio o en los servicios descritos; la versión publicada en esta página es la vigente. Si tienes dudas sobre estos términos, puedes plantearlas a través de los <a class="legal-link" href="#contacto">canales de contacto</a>.</p>
+          </div>
+        </details>
+        <details id="privacidad" class="legal-item">
+          <summary class="legal-summary">
+            <span>Política de privacidad</span>
+            <svg class="legal-indicator" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M4.5 7 9 11.5 13.5 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="legal-body">
+            <p>Este sitio es un portafolio estático e informativo de Luis Fontecilla. Esta política explica qué ocurre con la información cuando lo visitas o cuando decides contactar.</p>
+            <h3 class="legal-heading">Navegación y datos técnicos</h3>
+            <p>El sitio sirve una página y sus recursos estáticos de forma local, sin formularios, cuentas de usuario, analítica propia, rastreadores publicitarios ni código que establezca cookies. Sin embargo, el proveedor de alojamiento puede registrar datos técnicos de acceso —como dirección IP, navegador, fecha y hora— para entregar el sitio y protegerlo frente a abusos. Esos registros los gestiona el proveedor y pueden conservarse según sus propias políticas de retención.</p>
+            <h3 class="legal-heading">Información que envías voluntariamente</h3>
+            <p>Si decides contactar a Luis por WhatsApp, correo electrónico o LinkedIn, recibirá la información que entregues voluntariamente —por ejemplo, tu nombre, datos de contacto y el mensaje— con el fin de responder tu consulta y darle seguimiento. No envíes contraseñas, claves, datos financieros ni otra información sensible o secreta por esos canales.</p>
+            <h3 class="legal-heading">Servicios externos</h3>
+            <p>WhatsApp, LinkedIn, GitHub, Optima Tech y el correo corporativo son servicios de terceros ajenos a este sitio. Al usarlos, la información queda sujeta a sus propios términos, políticas de privacidad y medidas de seguridad. El sitio no incorpora contenido incrustado de esos servicios; sus enlaces solo se abren cuando los eliges.</p>
+            <h3 class="legal-heading">Tus derechos y cómo ejercerlos</h3>
+            <p>Según la normativa que resulte aplicable, puedes pedir a Luis el acceso, la rectificación o la eliminación de la información que hayas enviado voluntariamente. Para solicitarlo, escribe por los <a class="legal-link" href="#contacto">canales de contacto</a> o revisa el <a class="legal-link" href="#rol-actual">detalle del rol actual</a>.</p>
+          </div>
+        </details>
+      </div>
+
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/56958824271" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Luis por WhatsApp (abre una pestaña nueva)">
+    <svg class="icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" fill="currentColor"/></svg>
+  </a>
+</body>
+</html>

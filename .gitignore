@@ -1,0 +1,11 @@
+# Rust build artifacts. dist/ is generated too, but it is kept in the
+# repository so the site can be opened directly and tests can verify that the
+# checked-in artifact matches a fresh build.
+/target/
+
+# Local ODD orchestration notes
+/odd/
+
+# Local editor and OS files
+.DS_Store
+*.swp

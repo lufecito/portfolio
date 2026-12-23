@@ -1,0 +1,17 @@
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="Luis Fontecilla, inicio">
+          <span class="brand-mark" aria-hidden="true">LF<span class="brand-dot">.</span></span>
+        </a>
+        <p class="footer-note">{{ first_name }} {{ last_name }} · {{ location }}</p>
+      </div>
+      <p class="footer-role"><a href="#rol-actual">{{ role }}</a></p>
+      <ul class="footer-links" role="list">
+        <li><a href="{{ github_url }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="{{ linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#inicio">Volver arriba</a></li>
+      </ul>
+{{> components/legal.html }}
+    </div>
+  </footer>

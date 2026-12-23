@@ -1,0 +1,681 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2040" height="1360" viewBox="0 0 1530 1020" role="img" aria-labelledby="svgTitle svgDesc" lang="es-CL" font-family="Inter, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+  <title id="svgTitle">Luis Fontecilla — Ingeniero TI Senior</title>
+  <desc id="svgDesc">Concepto visual de portada para Luis Fontecilla: navegación, presentación profesional, escena isométrica de arquitectura de red y comienzo de la sección Sobre mí.</desc>
+
+  <defs>
+    <radialGradient id="bgGlow" cx="72%" cy="34%" r="80%">
+      <stop offset="0" stop-color="#112A3A"/>
+      <stop offset="0.38" stop-color="#0B1924"/>
+      <stop offset="0.72" stop-color="#080F17"/>
+      <stop offset="1" stop-color="#080D14"/>
+    </radialGradient>
+    <radialGradient id="sceneHalo" gradientUnits="userSpaceOnUse" cx="1118" cy="466" r="390">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#0F607A" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#080D14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stackHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="headlineGrad" gradientUnits="userSpaceOnUse" x1="92" y1="220" x2="92" y2="462">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#EDF4F8"/>
+      <stop offset="1" stop-color="#D7E3EB"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" gradientUnits="userSpaceOnUse" x1="96" y1="624" x2="286" y2="676">
+      <stop offset="0" stop-color="#6CEBFA"/>
+      <stop offset="0.48" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#12B5D2"/>
+    </linearGradient>
+    <linearGradient id="topRuleGrad" gradientUnits="userSpaceOnUse" x1="96" y1="98" x2="1434" y2="98">
+      <stop offset="0" stop-color="#7A9BAF" stop-opacity="0"/>
+      <stop offset="0.08" stop-color="#7A9BAF" stop-opacity="0.34"/>
+      <stop offset="0.72" stop-color="#688294" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#688294" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sectionRule" gradientUnits="userSpaceOnUse" x1="96" y1="844" x2="1434" y2="844">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.72"/>
+      <stop offset="0.085" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="0.48" stop-color="#61798A" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#61798A" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="accentLine" gradientUnits="userSpaceOnUse" x1="322" y1="150" x2="392" y2="150">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="plateFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#183D53"/>
+      <stop offset="0.52" stop-color="#0F2637"/>
+      <stop offset="1" stop-color="#091722"/>
+    </linearGradient>
+    <linearGradient id="glassLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63DDF2" stop-opacity="0.27"/>
+      <stop offset="0.5" stop-color="#1A4B64" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0B1D2B" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="glassRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08131E" stop-opacity="0.18"/>
+      <stop offset="0.58" stop-color="#1B4A63" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#2A6783" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="plateInset" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06121C" stop-opacity="0.88"/>
+      <stop offset="0.55" stop-color="#0C2232" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#163C52" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0" y1="2" x2="1" y2="0">
+      <stop offset="0" stop-color="#D6FBFF" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#8DEAF7" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#8DEAF7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="plateSideLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E3045"/>
+      <stop offset="0.35" stop-color="#0B2334"/>
+      <stop offset="1" stop-color="#05101A"/>
+    </linearGradient>
+    <linearGradient id="plateSideRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#154058"/>
+      <stop offset="0.42" stop-color="#0D2739"/>
+      <stop offset="1" stop-color="#06131E"/>
+    </linearGradient>
+    <linearGradient id="satFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#19435A"/>
+      <stop offset="0.55" stop-color="#0E2638"/>
+      <stop offset="1" stop-color="#091826"/>
+    </linearGradient>
+    <linearGradient id="satSideLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0C2B3D"/>
+      <stop offset="1" stop-color="#05101A"/>
+    </linearGradient>
+    <linearGradient id="satSideRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12384D"/>
+      <stop offset="1" stop-color="#06131E"/>
+    </linearGradient>
+
+    <linearGradient id="cloudStroke" gradientUnits="userSpaceOnUse" x1="1021" y1="164" x2="1215" y2="254">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#B4F6FF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" gradientUnits="userSpaceOnUse" x1="1118" y1="264" x2="1118" y2="300">
+      <stop offset="0" stop-color="#9EF3FC" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="sceneDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#7BD8EC" fill-opacity="0.48"/>
+    </pattern>
+    <radialGradient id="sceneDotsMaskGrad" gradientUnits="userSpaceOnUse" cx="1120" cy="466" r="392">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0.58" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="sceneDotsMask" maskUnits="userSpaceOnUse" x="760" y="120" width="700" height="720">
+      <rect x="760" y="120" width="700" height="720" fill="url(#sceneDotsMaskGrad)"/>
+    </mask>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <g id="background">
+    <rect x="0" y="0" width="1530" height="1020" fill="#080D14"/>
+    <rect x="0" y="0" width="1530" height="1020" fill="url(#bgGlow)"/>
+    <ellipse cx="1118" cy="466" rx="390" ry="340" fill="url(#sceneHalo)"/>
+    <rect x="772" y="124" width="694" height="700" fill="url(#sceneDots)" mask="url(#sceneDotsMask)"/>
+    <path d="M 0 96 H 1530" fill="none" stroke="#0E1A24" stroke-width="1"/>
+  </g>
+
+  <!-- TOP BAR -->
+  <g id="topbar">
+    <g id="logo" aria-label="LF.">
+      <text x="96" y="68" font-size="28" font-weight="800" letter-spacing="-1.4" fill="#F2F7FA">LF</text>
+      <circle cx="143" cy="61.5" r="8.5" fill="#22D3EE" fill-opacity="0.12"/>
+      <circle cx="143" cy="61.5" r="4.6" fill="#22D3EE"/>
+      <circle cx="141.7" cy="60.2" r="1.2" fill="#FFFFFF" fill-opacity="0.65"/>
+    </g>
+
+    <g id="primary-nav" font-size="15.5" font-weight="600" letter-spacing="0.1">
+      <text x="778" y="65.5" fill="#F2F7FA">Sobre mí</text>
+      <rect x="778" y="82" width="64" height="2" rx="1" fill="#22D3EE"/>
+      <text x="896" y="65.5" fill="#B3C3CF">Experiencia</text>
+      <text x="1036" y="65.5" fill="#B3C3CF">Especialidades</text>
+    </g>
+
+    <g id="contact-button">
+      <rect x="1284" y="38" width="150" height="44" rx="22" fill="#0D1823" fill-opacity="0.82" stroke="#6D8597" stroke-opacity="0.55" stroke-width="1.1"/>
+      <text x="1303" y="65.3" font-size="15.2" font-weight="600" letter-spacing="0.1" fill="#EEF5F8">Contacto</text>
+      <path d="M 1391 67.5 L 1404 54.5 M 1393.5 54.5 H 1404 V 65" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <line x1="96" y1="98" x2="1434" y2="98" stroke="url(#topRuleGrad)" stroke-width="1"/>
+  </g>
+
+  <!-- HERO / LEFT COLUMN -->
+  <g id="hero">
+    <g id="hero-copy">
+      <g id="eyebrow">
+        <circle cx="101" cy="149.5" r="10" fill="#34D399" fill-opacity="0.1"/>
+        <circle cx="101" cy="149.5" r="6" fill="#34D399" fill-opacity="0.16"/>
+        <circle cx="101" cy="149.5" r="3.4" fill="#34D399"/>
+        <circle cx="100.1" cy="148.6" r="1" fill="#D1FAE5" fill-opacity="0.8"/>
+        <text x="116" y="155.5" font-size="16.2" font-weight="600" letter-spacing="0.15" fill="#DCE8EE">TI Senior en Optima Tech</text>
+        <line x1="324" y1="149.5" x2="392" y2="149.5" stroke="url(#accentLine)" stroke-width="1.2"/>
+      </g>
+
+      <g id="headline">
+        <text x="92" y="326" font-size="140" font-weight="800" letter-spacing="-5.5" fill="url(#headlineGrad)">Luis</text>
+        <text x="92" y="458" font-size="140" font-weight="800" letter-spacing="-5.5" fill="url(#headlineGrad)">Fontecilla<tspan fill="#22D3EE">.</tspan></text>
+      </g>
+
+      <text id="subheading" x="96" y="512" font-size="23" font-weight="600" letter-spacing="0.1" fill="#CBD8E2">Ingeniero TI Senior</text>
+
+      <g id="lead-copy" font-size="20.5" font-weight="400" letter-spacing="0.05" fill="#AEBDCA">
+        <text x="96" y="557">Administro infraestructura, automatizo procesos</text>
+        <text x="96" y="588">y despliego soluciones para empresas.</text>
+      </g>
+
+      <g id="cta-actions">
+        <g id="cta-primary">
+          <rect x="96" y="628" width="192" height="52" rx="10" fill="#22D3EE" fill-opacity="0.09"/>
+          <rect x="96" y="624" width="192" height="52" rx="10" fill="url(#ctaGrad)" stroke="#B9F7FF" stroke-opacity="0.48" stroke-width="1"/>
+          <text x="120" y="656" font-size="15.6" font-weight="700" letter-spacing="0.05" fill="#04131C">Ver trayectoria</text>
+          <path d="M 260 642 V 657 M 253.5 650.8 L 260 657.3 L 266.5 650.8" fill="none" stroke="#04131C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+
+        <g id="cta-secondary">
+          <rect x="304" y="624" width="176" height="52" rx="10" fill="#0A141E" fill-opacity="0.68" stroke="#6B8496" stroke-opacity="0.52" stroke-width="1.1"/>
+          <path d="M 330 641 V 654 M 323.5 647.7 L 330 654.2 L 336.5 647.7 M 321 658 V 662 H 339 V 658" fill="none" stroke="#8DEAF7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="349" y="656" font-size="15.6" font-weight="600" letter-spacing="0.05" fill="#E8F0F5">Descargar CV</text>
+        </g>
+      </g>
+
+      <g id="social-row">
+        <g id="social-github" aria-label="GitHub">
+          <path transform="translate(96 728) scale(0.82)" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.71-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" fill="#9CB1C0"/>
+          <text x="124" y="742" font-size="14.5" font-weight="500" fill="#9CB1C0">GitHub</text>
+        </g>
+
+        <g id="social-linkedin" aria-label="LinkedIn">
+          <g transform="translate(204 728)">
+            <rect x="0" y="0" width="20" height="20" rx="4" fill="#98ADBD"/>
+            <circle cx="5.4" cy="6.1" r="1.5" fill="#080F17"/>
+            <rect x="4.1" y="8.6" width="2.6" height="7" fill="#080F17"/>
+            <path d="M 8.6 8.6 H 11.1 V 9.6 C 11.5 8.9 12.4 8.4 13.5 8.4 C 15.5 8.4 16.5 9.7 16.5 11.9 V 15.6 H 13.9 V 12.3 C 13.9 11.3 13.5 10.7 12.7 10.7 C 11.9 10.7 11.3 11.3 11.3 12.3 V 15.6 H 8.6 Z" fill="#080F17"/>
+          </g>
+          <text x="232" y="742" font-size="14.5" font-weight="500" fill="#9CB1C0">LinkedIn</text>
+        </g>
+
+        <line x1="311" y1="727" x2="311" y2="748" stroke="#52697B" stroke-opacity="0.6" stroke-width="1"/>
+
+        <g id="location" aria-label="Santiago, Chile">
+          <path d="M 340 723.5 C 334.8 723.5 331 727.3 331 732.5 C 331 739 340 747 340 747 C 340 747 349 739 349 732.5 C 349 727.3 345.2 723.5 340 723.5 Z" fill="none" stroke="#8DEAF7" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="340" cy="732.6" r="2.8" fill="none" stroke="#8DEAF7" stroke-width="1.5"/>
+          <text x="359" y="741" font-size="14.5" font-weight="500" fill="#9CB1C0">Santiago, Chile</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- HERO / ISOMETRIC NETWORK SCENE -->
+    <g id="hero-network-scene">
+      <!-- blueprint guides -->
+      <g id="scene-guides" fill="none">
+        <ellipse cx="1118" cy="512" rx="322" ry="176" stroke="#6CC9DD" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 7"/>
+        <ellipse cx="1118" cy="512" rx="250" ry="137" stroke="#6CC9DD" stroke-opacity="0.075" stroke-width="1" stroke-dasharray="2 7"/>
+        <line x1="1118" y1="142" x2="1118" y2="800" stroke="#8AB5C7" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="3 7"/>
+        <line x1="782" y1="512" x2="1446" y2="512" stroke="#8AB5C7" stroke-opacity="0.065" stroke-width="1" stroke-dasharray="3 7"/>
+        <path d="M 788 154 V 132 H 810 M 1438 154 V 132 H 1416 M 788 786 V 808 H 810 M 1438 786 V 808 H 1416" stroke="#8AAABB" stroke-opacity="0.32" stroke-width="1.2" stroke-linecap="square"/>
+        <path d="M 797 470 H 807 M 802 465 V 475 M 1425 444 H 1435 M 1430 439 V 449 M 1255 756 H 1265 M 1260 751 V 761 M 941 184 H 951 M 946 179 V 189" stroke="#67D8EB" stroke-opacity="0.42" stroke-width="1"/>
+        <circle cx="1118" cy="512" r="3" fill="#0D1B27" stroke="#67D8EB" stroke-opacity="0.38" stroke-width="1"/>
+      </g>
+
+      <!-- circuit routes -->
+      <g id="circuit-routes" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <g id="route-shield">
+          <path d="M 1304 390 H 1326 V 336 L 1342 310 L 1364 298" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="10"/>
+          <path d="M 1304 390 H 1326 V 336 L 1342 310 L 1364 298" stroke="#22D3EE" stroke-opacity="0.17" stroke-width="4.6"/>
+          <path d="M 1304 390 H 1326 V 336 L 1342 310 L 1364 298" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="2.4"/>
+          <path d="M 1304 390 H 1326 V 336 L 1342 310 L 1364 298" stroke="#B8F6FD" stroke-width="1.2"/>
+          <path d="M 1304 390 H 1326 V 336 L 1342 310 L 1364 298" stroke="#F2FEFF" stroke-opacity="0.75" stroke-width="0.5"/>
+        </g>
+        <g id="route-terminal">
+          <path d="M 933 390 H 898 L 874 414 L 850 408" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="10"/>
+          <path d="M 933 390 H 898 L 874 414 L 850 408" stroke="#22D3EE" stroke-opacity="0.17" stroke-width="4.6"/>
+          <path d="M 933 390 H 898 L 874 414 L 850 408" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="2.4"/>
+          <path d="M 933 390 H 898 L 874 414 L 850 408" stroke="#B8F6FD" stroke-width="1.2"/>
+          <path d="M 933 390 H 898 L 874 414 L 850 408" stroke="#F2FEFF" stroke-opacity="0.75" stroke-width="0.5"/>
+        </g>
+        <g id="route-servers">
+          <path d="M 933 570 H 900 V 618 L 858 662" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="10"/>
+          <path d="M 933 570 H 900 V 618 L 858 662" stroke="#22D3EE" stroke-opacity="0.17" stroke-width="4.6"/>
+          <path d="M 933 570 H 900 V 618 L 858 662" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="2.4"/>
+          <path d="M 933 570 H 900 V 618 L 858 662" stroke="#B8F6FD" stroke-width="1.2"/>
+          <path d="M 933 570 H 900 V 618 L 858 662" stroke="#F2FEFF" stroke-opacity="0.75" stroke-width="0.5"/>
+        </g>
+        <g id="route-network">
+          <path d="M 1303 570 H 1326 V 592 L 1344 610 L 1362 612" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="10"/>
+          <path d="M 1303 570 H 1326 V 592 L 1344 610 L 1362 612" stroke="#22D3EE" stroke-opacity="0.17" stroke-width="4.6"/>
+          <path d="M 1303 570 H 1326 V 592 L 1344 610 L 1362 612" stroke="#22D3EE" stroke-opacity="0.48" stroke-width="2.4"/>
+          <path d="M 1303 570 H 1326 V 592 L 1344 610 L 1362 612" stroke="#B8F6FD" stroke-width="1.2"/>
+          <path d="M 1303 570 H 1326 V 592 L 1344 610 L 1362 612" stroke="#F2FEFF" stroke-opacity="0.75" stroke-width="0.5"/>
+        </g>
+
+        <g id="circuit-stubs" stroke="#67E8F9" stroke-opacity="0.58" stroke-width="1.1">
+          <path d="M 1326 356 H 1340 V 342"/>
+          <path d="M 898 390 V 372 H 884"/>
+          <path d="M 900 606 H 914 V 620"/>
+          <path d="M 1326 592 H 1340 V 606"/>
+          <circle cx="1340" cy="342" r="1.7" fill="#C9F9FF" stroke="none"/>
+          <circle cx="884" cy="372" r="1.7" fill="#C9F9FF" stroke="none"/>
+          <circle cx="914" cy="620" r="1.7" fill="#C9F9FF" stroke="none"/>
+          <circle cx="1340" cy="606" r="1.7" fill="#C9F9FF" stroke="none"/>
+        </g>
+      </g>
+
+      <!-- satellite: shield -->
+      <g id="satellite-shield">
+        <ellipse cx="1364" cy="294" rx="86" ry="40" fill="url(#nodeGlow)"/>
+        <polygon points="1296,260 1364,298 1364,311 1296,273" fill="url(#satSideLeft)"/>
+        <polygon points="1364,298 1432,260 1432,273 1364,311" fill="url(#satSideRight)"/>
+        <polygon points="1364,222 1432,260 1364,298 1296,260" fill="url(#satFace)"/>
+        <polygon points="1364,234 1410,260 1364,286 1318,260" fill="#071521" fill-opacity="0.5" stroke="#7DD3FC" stroke-opacity="0.2" stroke-width="0.8"/>
+        <path d="M 1296 260 L 1364 222 L 1432 260" fill="none" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 1296 260 L 1364 222 L 1432 260" fill="none" stroke="#A9F3FC" stroke-opacity="0.92" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M 1296 260 L 1364 298 L 1432 260" fill="none" stroke="#6EDCEC" stroke-opacity="0.55" stroke-width="1"/>
+        <path d="M 1296 273 L 1364 311 L 1432 273" fill="none" stroke="#0F809B" stroke-opacity="0.72" stroke-width="1"/>
+        <g transform="matrix(0.872 -0.487 0 1 1364 298)" aria-hidden="true">
+          <rect x="13" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="33" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="53" y="5.2" width="13" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <circle cx="20" cy="11.4" r="1.15" fill="#5FE8FA"/>
+          <circle cx="40" cy="11.4" r="1.15" fill="#5FE8FA" fill-opacity="0.6"/>
+          <circle cx="59" cy="11.4" r="1.15" fill="#5FE8FA"/>
+        </g>
+        <g transform="matrix(0.872 0.487 0 1 1296 260)" aria-hidden="true">
+          <rect x="17" y="4.8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <rect x="17" y="8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <circle cx="49" cy="7.4" r="1.2" fill="#5FE8FA"/>
+        </g>
+        <path d="M 1364 234 L 1383 241 V 258 C 1383 270 1375 280 1364 286 C 1353 280 1345 270 1345 258 V 241 Z" fill="#06131F" fill-opacity="0.9"/>
+        <path d="M 1364 234 L 1383 241 V 258 C 1383 270 1375 280 1364 286 C 1353 280 1345 270 1345 258 V 241 Z" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 1364 234 L 1383 241 V 258 C 1383 270 1375 280 1364 286 C 1353 280 1345 270 1345 258 V 241 Z" fill="none" stroke="#A9F3FC" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M 1355 258 L 1362 265 L 1374 252" fill="none" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 1355 258 L 1362 265 L 1374 252" fill="none" stroke="#F2FEFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- satellite: terminal -->
+      <g id="satellite-terminal">
+        <ellipse cx="850" cy="482" rx="86" ry="40" fill="url(#nodeGlow)"/>
+        <polygon points="782,446 850,484 850,497 782,459" fill="url(#satSideLeft)"/>
+        <polygon points="850,484 918,446 918,459 850,497" fill="url(#satSideRight)"/>
+        <polygon points="850,408 918,446 850,484 782,446" fill="url(#satFace)"/>
+        <polygon points="850,420 896,446 850,472 804,446" fill="#071521" fill-opacity="0.5" stroke="#7DD3FC" stroke-opacity="0.2" stroke-width="0.8"/>
+        <path d="M 782 446 L 850 408 L 918 446" fill="none" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 782 446 L 850 408 L 918 446" fill="none" stroke="#A9F3FC" stroke-opacity="0.92" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M 782 446 L 850 484 L 918 446" fill="none" stroke="#6EDCEC" stroke-opacity="0.55" stroke-width="1"/>
+        <path d="M 782 459 L 850 497 L 918 459" fill="none" stroke="#0F809B" stroke-opacity="0.72" stroke-width="1"/>
+        <g transform="matrix(0.872 -0.487 0 1 850 484)" aria-hidden="true">
+          <rect x="13" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="33" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="53" y="5.2" width="13" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <circle cx="20" cy="11.4" r="1.15" fill="#5FE8FA"/>
+          <circle cx="40" cy="11.4" r="1.15" fill="#5FE8FA" fill-opacity="0.6"/>
+          <circle cx="59" cy="11.4" r="1.15" fill="#5FE8FA"/>
+        </g>
+        <g transform="matrix(0.872 0.487 0 1 782 446)" aria-hidden="true">
+          <rect x="17" y="4.8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <rect x="17" y="8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <circle cx="49" cy="7.4" r="1.2" fill="#5FE8FA"/>
+        </g>
+        <rect x="827" y="425" width="46" height="32" rx="4" fill="#06131F" fill-opacity="0.94"/>
+        <rect x="827" y="425" width="46" height="32" rx="4" fill="none" stroke="#22D3EE" stroke-opacity="0.2" stroke-width="5"/>
+        <rect x="827" y="425" width="46" height="32" rx="4" fill="none" stroke="#9EF1FB" stroke-width="1.4"/>
+        <line x1="828" y1="434" x2="872" y2="434" stroke="#5FD5E8" stroke-opacity="0.45" stroke-width="0.9"/>
+        <circle cx="833" cy="429.8" r="1.15" fill="#67E8F9"/>
+        <circle cx="837.5" cy="429.8" r="1.15" fill="#67E8F9" fill-opacity="0.5"/>
+        <polyline points="836,442 842,446.5 836,451" fill="none" stroke="#F0FDFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="847" y1="451" x2="858" y2="451" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- satellite: multi-server -->
+      <g id="satellite-servers">
+        <ellipse cx="858" cy="736" rx="86" ry="40" fill="url(#nodeGlow)"/>
+        <polygon points="790,700 858,738 858,751 790,713" fill="url(#satSideLeft)"/>
+        <polygon points="858,738 926,700 926,713 858,751" fill="url(#satSideRight)"/>
+        <polygon points="858,662 926,700 858,738 790,700" fill="url(#satFace)"/>
+        <polygon points="858,674 904,700 858,726 812,700" fill="#071521" fill-opacity="0.5" stroke="#7DD3FC" stroke-opacity="0.2" stroke-width="0.8"/>
+        <path d="M 790 700 L 858 662 L 926 700" fill="none" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 790 700 L 858 662 L 926 700" fill="none" stroke="#A9F3FC" stroke-opacity="0.92" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M 790 700 L 858 738 L 926 700" fill="none" stroke="#6EDCEC" stroke-opacity="0.55" stroke-width="1"/>
+        <path d="M 790 713 L 858 751 L 926 713" fill="none" stroke="#0F809B" stroke-opacity="0.72" stroke-width="1"/>
+        <g transform="matrix(0.872 -0.487 0 1 858 738)" aria-hidden="true">
+          <rect x="13" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="33" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="53" y="5.2" width="13" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <circle cx="20" cy="11.4" r="1.15" fill="#5FE8FA"/>
+          <circle cx="40" cy="11.4" r="1.15" fill="#5FE8FA" fill-opacity="0.6"/>
+          <circle cx="59" cy="11.4" r="1.15" fill="#5FE8FA"/>
+        </g>
+        <g transform="matrix(0.872 0.487 0 1 790 700)" aria-hidden="true">
+          <rect x="17" y="4.8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <rect x="17" y="8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <circle cx="49" cy="7.4" r="1.2" fill="#5FE8FA"/>
+        </g>
+        <g id="icon-server-stack">
+          <rect x="835" y="680" width="46" height="9.5" rx="2" fill="#06131F" stroke="#83E8F5" stroke-opacity="0.8" stroke-width="1"/>
+          <circle cx="841" cy="684.7" r="1.15" fill="#34D399"/>
+          <circle cx="845.5" cy="684.7" r="1.15" fill="#67E8F9"/>
+          <circle cx="850" cy="684.7" r="1.15" fill="#67E8F9" fill-opacity="0.55"/>
+          <line x1="857" y1="684.7" x2="876" y2="684.7" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1"/>
+          <rect x="835" y="692.5" width="46" height="9.5" rx="2" fill="#06131F" stroke="#83E8F5" stroke-opacity="0.8" stroke-width="1"/>
+          <circle cx="841" cy="697.2" r="1.15" fill="#67E8F9"/>
+          <circle cx="845.5" cy="697.2" r="1.15" fill="#67E8F9" fill-opacity="0.55"/>
+          <circle cx="850" cy="697.2" r="1.15" fill="#67E8F9"/>
+          <line x1="857" y1="697.2" x2="876" y2="697.2" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1"/>
+          <rect x="835" y="705" width="46" height="9.5" rx="2" fill="#06131F" stroke="#83E8F5" stroke-opacity="0.8" stroke-width="1"/>
+          <circle cx="841" cy="709.7" r="1.15" fill="#67E8F9" fill-opacity="0.55"/>
+          <circle cx="845.5" cy="709.7" r="1.15" fill="#67E8F9"/>
+          <circle cx="850" cy="709.7" r="1.15" fill="#67E8F9"/>
+          <line x1="857" y1="709.7" x2="876" y2="709.7" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1"/>
+        </g>
+      </g>
+
+      <!-- satellite: network graph -->
+      <g id="satellite-network">
+        <ellipse cx="1362" cy="686" rx="88" ry="40" fill="url(#nodeGlow)"/>
+        <polygon points="1292,650 1362,688 1362,701 1292,663" fill="url(#satSideLeft)"/>
+        <polygon points="1362,688 1432,650 1432,663 1362,701" fill="url(#satSideRight)"/>
+        <polygon points="1362,612 1432,650 1362,688 1292,650" fill="url(#satFace)"/>
+        <polygon points="1362,624 1410,650 1362,676 1314,650" fill="#071521" fill-opacity="0.5" stroke="#7DD3FC" stroke-opacity="0.2" stroke-width="0.8"/>
+        <path d="M 1292 650 L 1362 612 L 1432 650" fill="none" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 1292 650 L 1362 612 L 1432 650" fill="none" stroke="#A9F3FC" stroke-opacity="0.92" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M 1292 650 L 1362 688 L 1432 650" fill="none" stroke="#6EDCEC" stroke-opacity="0.55" stroke-width="1"/>
+        <path d="M 1292 663 L 1362 701 L 1432 663" fill="none" stroke="#0F809B" stroke-opacity="0.72" stroke-width="1"/>
+        <g transform="matrix(0.872 -0.487 0 1 1362 688)" aria-hidden="true">
+          <rect x="13" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="33" y="5.2" width="15" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <rect x="53" y="5.2" width="13" height="5" rx="1" fill="#05111B" stroke="#288BA3" stroke-width="0.8"/>
+          <circle cx="20" cy="11.4" r="1.15" fill="#5FE8FA"/>
+          <circle cx="40" cy="11.4" r="1.15" fill="#5FE8FA" fill-opacity="0.6"/>
+          <circle cx="59" cy="11.4" r="1.15" fill="#5FE8FA"/>
+        </g>
+        <g transform="matrix(0.872 0.487 0 1 1292 650)" aria-hidden="true">
+          <rect x="17" y="4.8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <rect x="17" y="8" width="23" height="1.8" rx="0.9" fill="#040D15" stroke="#1C5A6D" stroke-width="0.5"/>
+          <circle cx="49" cy="7.4" r="1.2" fill="#5FE8FA"/>
+        </g>
+        <g id="icon-network-graph" fill="none" stroke-linecap="round">
+          <circle cx="1362" cy="648" r="11" fill="#22D3EE" fill-opacity="0.1" stroke="none"/>
+          <path d="M 1342 631 L 1362 648 L 1383 633 M 1362 648 L 1340 667 M 1362 648 L 1384 663" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="4"/>
+          <path d="M 1342 631 L 1362 648 L 1383 633 M 1362 648 L 1340 667 M 1362 648 L 1384 663" stroke="#8DEAF7" stroke-width="1.25"/>
+          <circle cx="1342" cy="631" r="4.2" fill="#071521" stroke="#B8F6FD" stroke-width="1.3"/>
+          <circle cx="1383" cy="633" r="4.2" fill="#071521" stroke="#B8F6FD" stroke-width="1.3"/>
+          <circle cx="1340" cy="667" r="4.2" fill="#071521" stroke="#B8F6FD" stroke-width="1.3"/>
+          <circle cx="1384" cy="663" r="4.2" fill="#071521" stroke="#B8F6FD" stroke-width="1.3"/>
+          <circle cx="1362" cy="648" r="6.6" fill="#071521" stroke="#D8FCFF" stroke-width="1.6"/>
+          <circle cx="1362" cy="648" r="2.1" fill="#22D3EE" stroke="none"/>
+        </g>
+      </g>
+
+      <!-- central stacked glass/server plates -->
+      <g id="central-stack">
+        <ellipse cx="1118" cy="566" rx="330" ry="190" fill="url(#stackHalo)"/>
+
+        <!-- bottom plate -->
+        <g id="plate-bottom">
+          <polygon points="933,570 1118,674 1118,696 933,592" fill="url(#plateSideLeft)"/>
+          <polygon points="1118,674 1303,570 1303,592 1118,696" fill="url(#plateSideRight)"/>
+          <polygon points="1118,466 1303,570 1118,674 933,570" fill="url(#plateFace)"/>
+          <polygon points="1118,466 933,570 1118,674" fill="url(#glassLeft)"/>
+          <polygon points="1118,466 1303,570 1118,674" fill="url(#glassRight)"/>
+          <polygon points="933,570 1118,466 1168,498 983,602" fill="url(#glassSheen)"/>
+          <polygon points="1118,488 1263,570 1118,652 973,570" fill="url(#plateInset)" stroke="#82DDEC" stroke-opacity="0.24" stroke-width="1"/>
+
+          <g id="bottom-core">
+            <polygon points="1118,588 1190,628 1118,668 1046,628" fill="#06131F" fill-opacity="0.86" stroke="#3DAEC5" stroke-opacity="0.56" stroke-width="1"/>
+            <polygon points="1118,600 1168,628 1118,656 1068,628" fill="none" stroke="#67E8F9" stroke-opacity="0.26" stroke-width="1"/>
+            <polygon points="1118,614 1142,628 1118,642 1094,628" fill="#22D3EE" fill-opacity="0.12" stroke="#8DEAF7" stroke-opacity="0.55" stroke-width="1"/>
+            <circle cx="1118" cy="628" r="2.4" fill="#DFFCFE"/>
+            <circle cx="1060" cy="628" r="1.6" fill="#67E8F9" fill-opacity="0.7"/>
+            <circle cx="1176" cy="628" r="1.6" fill="#67E8F9" fill-opacity="0.7"/>
+          </g>
+
+          <g transform="matrix(0.871 -0.49 0 1 1118 674)" aria-hidden="true">
+            <rect x="26" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="55" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="84" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="113" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="142" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="171" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <circle cx="36.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="65.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="94.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="123.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="152.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="181.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+          </g>
+          <g transform="matrix(0.871 0.49 0 1 933 570)" aria-hidden="true">
+            <rect x="28" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="28" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="72" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="72" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="116" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="116" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="160" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="160" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <circle cx="44" cy="19.2" r="1.25" fill="#45DDF3"/>
+            <circle cx="88" cy="19.2" r="1.25" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="132" cy="19.2" r="1.25" fill="#45DDF3"/>
+            <circle cx="176" cy="19.2" r="1.25" fill="#45DDF3" fill-opacity="0.55"/>
+          </g>
+
+          <path d="M 933 570 L 1118 466 L 1303 570" fill="none" stroke="#22D3EE" stroke-opacity="0.1" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M 933 570 L 1118 466 L 1303 570" fill="none" stroke="#8FEAFA" stroke-opacity="0.74" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M 933 570 L 1118 674 L 1303 570" fill="none" stroke="#5FD6E9" stroke-opacity="0.66" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M 933 592 L 1118 696 L 1303 592" fill="none" stroke="#168AA5" stroke-opacity="0.68" stroke-width="1" stroke-linejoin="round"/>
+          <path d="M 933 570 V 592 M 1303 570 V 592" fill="none" stroke="#4CC7DD" stroke-opacity="0.55" stroke-width="1"/>
+        </g>
+
+        <!-- middle plate -->
+        <g id="plate-middle">
+          <polygon points="933,480 1118,584 1118,606 933,502" fill="url(#plateSideLeft)"/>
+          <polygon points="1118,584 1303,480 1303,502 1118,606" fill="url(#plateSideRight)"/>
+          <polygon points="1118,376 1303,480 1118,584 933,480" fill="url(#plateFace)"/>
+          <polygon points="1118,376 933,480 1118,584" fill="url(#glassLeft)"/>
+          <polygon points="1118,376 1303,480 1118,584" fill="url(#glassRight)"/>
+          <polygon points="933,480 1118,376 1168,408 983,512" fill="url(#glassSheen)"/>
+          <polygon points="1118,398 1263,480 1118,562 973,480" fill="url(#plateInset)" stroke="#82DDEC" stroke-opacity="0.24" stroke-width="1"/>
+
+          <g id="middle-core">
+            <polygon points="1118,496 1192,538 1118,580 1044,538" fill="#06131F" fill-opacity="0.88" stroke="#3FAFC6" stroke-opacity="0.58" stroke-width="1"/>
+            <polygon points="1118,508 1166,538 1118,568 1070,538" fill="none" stroke="#67E8F9" stroke-opacity="0.28" stroke-width="1"/>
+            <polygon points="1118,522 1148,538 1118,554 1088,538" fill="#22D3EE" fill-opacity="0.12" stroke="#8DEAF7" stroke-opacity="0.6" stroke-width="1"/>
+            <circle cx="1118" cy="538" r="2.6" fill="#DFFCFE"/>
+            <circle cx="1074" cy="546" r="1.5" fill="#67E8F9" fill-opacity="0.72"/>
+            <circle cx="1162" cy="546" r="1.5" fill="#67E8F9" fill-opacity="0.72"/>
+            <path d="M 1044 538 H 1024 M 1192 538 H 1212" fill="none" stroke="#67E8F9" stroke-opacity="0.36" stroke-width="1"/>
+          </g>
+
+          <g transform="matrix(0.871 -0.49 0 1 1118 584)" aria-hidden="true">
+            <rect x="26" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="55" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="84" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="113" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="142" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="171" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <circle cx="36.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="65.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="94.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="123.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="152.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="181.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+          </g>
+          <g transform="matrix(0.871 0.49 0 1 933 480)" aria-hidden="true">
+            <rect x="28" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="28" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="72" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="72" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="116" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="116" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="160" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="160" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <circle cx="44" cy="19.2" r="1.25" fill="#45DDF3"/>
+            <circle cx="88" cy="19.2" r="1.25" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="132" cy="19.2" r="1.25" fill="#45DDF3"/>
+            <circle cx="176" cy="19.2" r="1.25" fill="#45DDF3" fill-opacity="0.55"/>
+          </g>
+
+          <path d="M 933 480 L 1118 376 L 1303 480" fill="none" stroke="#22D3EE" stroke-opacity="0.1" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M 933 480 L 1118 376 L 1303 480" fill="none" stroke="#8FEAFA" stroke-opacity="0.8" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M 933 480 L 1118 584 L 1303 480" fill="none" stroke="#5FD6E9" stroke-opacity="0.7" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M 933 502 L 1118 606 L 1303 502" fill="none" stroke="#168AA5" stroke-opacity="0.68" stroke-width="1" stroke-linejoin="round"/>
+          <path d="M 933 480 V 502 M 1303 480 V 502" fill="none" stroke="#4CC7DD" stroke-opacity="0.55" stroke-width="1"/>
+        </g>
+
+        <!-- top plate -->
+        <g id="plate-top">
+          <polygon points="933,390 1118,494 1118,516 933,412" fill="url(#plateSideLeft)"/>
+          <polygon points="1118,494 1303,390 1303,412 1118,516" fill="url(#plateSideRight)"/>
+          <polygon points="1118,286 1303,390 1118,494 933,390" fill="url(#plateFace)"/>
+          <polygon points="1118,286 933,390 1118,494" fill="url(#glassLeft)"/>
+          <polygon points="1118,286 1303,390 1118,494" fill="url(#glassRight)"/>
+          <polygon points="933,390 1118,286 1170,318 985,422" fill="url(#glassSheen)"/>
+          <polygon points="1118,308 1263,390 1118,472 973,390" fill="url(#plateInset)" stroke="#82DDEC" stroke-opacity="0.27" stroke-width="1"/>
+          <polygon points="1118,320 1236,390 1118,460 1000,390" fill="none" stroke="#8DEAF7" stroke-opacity="0.13" stroke-width="1" stroke-dasharray="1.5 5"/>
+
+          <g id="top-plate-traces" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 973 390 H 1004 L 1030 414 H 1050" stroke="#22D3EE" stroke-opacity="0.2" stroke-width="4"/>
+            <path d="M 973 390 H 1004 L 1030 414 H 1050" stroke="#8DEAF7" stroke-opacity="0.7" stroke-width="1.15"/>
+            <path d="M 1263 390 H 1232 L 1206 414 H 1186" stroke="#22D3EE" stroke-opacity="0.2" stroke-width="4"/>
+            <path d="M 1263 390 H 1232 L 1206 414 H 1186" stroke="#8DEAF7" stroke-opacity="0.7" stroke-width="1.15"/>
+            <circle cx="1004" cy="390" r="1.9" fill="#D8FCFF" stroke="none"/>
+            <circle cx="1030" cy="414" r="1.9" fill="#D8FCFF" stroke="none"/>
+            <circle cx="1232" cy="390" r="1.9" fill="#D8FCFF" stroke="none"/>
+            <circle cx="1206" cy="414" r="1.9" fill="#D8FCFF" stroke="none"/>
+            <circle cx="973" cy="390" r="2.4" fill="#0B1C29" stroke="#8DEAF7" stroke-opacity="0.8" stroke-width="1.1"/>
+            <circle cx="1263" cy="390" r="2.4" fill="#0B1C29" stroke="#8DEAF7" stroke-opacity="0.8" stroke-width="1.1"/>
+            <circle cx="1118" cy="472" r="2.4" fill="#0B1C29" stroke="#8DEAF7" stroke-opacity="0.8" stroke-width="1.1"/>
+          </g>
+
+          <g transform="matrix(0.871 -0.49 0 1 1118 494)" aria-hidden="true">
+            <rect x="26" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="55" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="84" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="113" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="142" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <rect x="171" y="6.5" width="21" height="8" rx="1.3" fill="#05111B" stroke="#2A92A9" stroke-width="0.9"/>
+            <circle cx="36.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="65.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="94.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="123.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="152.5" cy="18.5" r="1.3" fill="#45DDF3"/>
+            <circle cx="181.5" cy="18.5" r="1.3" fill="#45DDF3" fill-opacity="0.55"/>
+          </g>
+          <g transform="matrix(0.871 0.49 0 1 933 390)" aria-hidden="true">
+            <rect x="28" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="28" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="72" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="72" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="116" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="116" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="160" y="8" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <rect x="160" y="13" width="32" height="2.3" rx="1.1" fill="#050F18" stroke="#19536A" stroke-width="0.5"/>
+            <circle cx="44" cy="19.2" r="1.25" fill="#45DDF3"/>
+            <circle cx="88" cy="19.2" r="1.25" fill="#45DDF3" fill-opacity="0.55"/>
+            <circle cx="132" cy="19.2" r="1.25" fill="#45DDF3"/>
+            <circle cx="176" cy="19.2" r="1.25" fill="#45DDF3" fill-opacity="0.55"/>
+          </g>
+
+          <path d="M 933 390 L 1118 286 L 1303 390" fill="none" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M 933 390 L 1118 286 L 1303 390" fill="none" stroke="#22D3EE" stroke-opacity="0.34" stroke-width="3.4" stroke-linejoin="round"/>
+          <path d="M 933 390 L 1118 286 L 1303 390" fill="none" stroke="#E0FBFF" stroke-opacity="0.88" stroke-width="1.35" stroke-linejoin="round"/>
+          <path d="M 1118 286 L 1303 390" fill="none" stroke="#9EF3FC" stroke-opacity="0.58" stroke-width="1.2" stroke-linejoin="round"/>
+          <path d="M 933 390 L 1118 494 L 1303 390" fill="none" stroke="#7AE3F1" stroke-opacity="0.76" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M 933 412 L 1118 516 L 1303 412" fill="none" stroke="#168AA5" stroke-opacity="0.72" stroke-width="1" stroke-linejoin="round"/>
+          <path d="M 933 390 V 412 M 1303 390 V 412" fill="none" stroke="#4CC7DD" stroke-opacity="0.58" stroke-width="1"/>
+          <path d="M 933 390 L 1118 286" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="0.6" stroke-linejoin="round"/>
+        </g>
+
+        <!-- floating linework cloud hologram -->
+        <g id="cloud-hologram">
+          <path d="M 1100 260 L 1034 322 M 1136 260 L 1198 322" fill="none" stroke="#67E8F9" stroke-opacity="0.17" stroke-width="1" stroke-dasharray="2 4"/>
+          <path d="M 1118 264 V 296" fill="none" stroke="url(#beamGrad)" stroke-width="1.5" stroke-linecap="round"/>
+          <polygon points="1118,290 1125,297 1118,304 1111,297" fill="#0A1B28" stroke="#8DEAF7" stroke-opacity="0.75" stroke-width="1"/>
+
+          <path d="M 1050 249 C 1032 249 1020 236 1021 220 C 1022 204 1036 193 1052 194 C 1059 171 1083 158 1106 165 C 1121 169 1133 180 1138 194 C 1156 188 1177 197 1185 214 C 1198 216 1208 226 1211 239 C 1215 250 1209 261 1197 262 L 1060 262 C 1053 262 1048 257 1048 250 Z" fill="#0A1D2C" fill-opacity="0.62" stroke="#22D3EE" stroke-opacity="0.08" stroke-width="10" stroke-linejoin="round"/>
+          <path d="M 1050 249 C 1032 249 1020 236 1021 220 C 1022 204 1036 193 1052 194 C 1059 171 1083 158 1106 165 C 1121 169 1133 180 1138 194 C 1156 188 1177 197 1185 214 C 1198 216 1208 226 1211 239 C 1215 250 1209 261 1197 262 L 1060 262 C 1053 262 1048 257 1048 250 Z" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="4.5" stroke-linejoin="round"/>
+          <path d="M 1050 249 C 1032 249 1020 236 1021 220 C 1022 204 1036 193 1052 194 C 1059 171 1083 158 1106 165 C 1121 169 1133 180 1138 194 C 1156 188 1177 197 1185 214 C 1198 216 1208 226 1211 239 C 1215 250 1209 261 1197 262 L 1060 262 C 1053 262 1048 257 1048 250 Z" fill="none" stroke="url(#cloudStroke)" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M 1050 249 C 1032 249 1020 236 1021 220 C 1022 204 1036 193 1052 194 C 1059 171 1083 158 1106 165 C 1121 169 1133 180 1138 194 C 1156 188 1177 197 1185 214 C 1198 216 1208 226 1211 239 C 1215 250 1209 261 1197 262" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+
+          <g id="cloud-data-flow" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 1074 230 H 1092 L 1101 221 H 1121 L 1131 230 H 1162" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="5"/>
+            <path d="M 1074 230 H 1092 L 1101 221 H 1121 L 1131 230 H 1162" stroke="#B8F6FD" stroke-width="1.35"/>
+            <circle cx="1074" cy="230" r="2.7" fill="#0B1D2B" stroke="#A9F3FC" stroke-width="1.2"/>
+            <circle cx="1162" cy="230" r="2.7" fill="#0B1D2B" stroke="#A9F3FC" stroke-width="1.2"/>
+            <circle cx="1111" cy="221" r="2.3" fill="#22D3EE" stroke="none"/>
+            <line x1="1086" y1="242" x2="1150" y2="242" stroke="#67E8F9" stroke-opacity="0.34" stroke-width="1.2"/>
+            <line x1="1104" y1="249" x2="1136" y2="249" stroke="#67E8F9" stroke-opacity="0.24" stroke-width="1.2"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- pulse points -->
+      <g id="pulse-points">
+        <g transform="translate(1326 356)">
+          <circle r="8" fill="#22D3EE" fill-opacity="0.08"/>
+          <circle r="3.6" fill="#22D3EE" fill-opacity="0.2"/>
+          <circle r="1.6" fill="#E8FDFF"/>
+        </g>
+        <g transform="translate(898 390)">
+          <circle r="8" fill="#22D3EE" fill-opacity="0.08"/>
+          <circle r="3.6" fill="#22D3EE" fill-opacity="0.2"/>
+          <circle r="1.6" fill="#E8FDFF"/>
+        </g>
+        <g transform="translate(900 614)">
+          <circle r="8" fill="#22D3EE" fill-opacity="0.08"/>
+          <circle r="3.6" fill="#22D3EE" fill-opacity="0.2"/>
+          <circle r="1.6" fill="#E8FDFF"/>
+        </g>
+        <g transform="translate(1326 592)">
+          <circle r="8" fill="#22D3EE" fill-opacity="0.08"/>
+          <circle r="3.6" fill="#22D3EE" fill-opacity="0.2"/>
+          <circle r="1.6" fill="#E8FDFF"/>
+        </g>
+        <g transform="translate(1344 610)">
+          <circle r="7" fill="#22D3EE" fill-opacity="0.08"/>
+          <circle r="3.2" fill="#22D3EE" fill-opacity="0.2"/>
+          <circle r="1.5" fill="#E8FDFF"/>
+        </g>
+        <g transform="translate(874 414)">
+          <circle r="7" fill="#22D3EE" fill-opacity="0.08"/>
+          <circle r="3.2" fill="#22D3EE" fill-opacity="0.2"/>
+          <circle r="1.5" fill="#E8FDFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ABOUT SECTION / START BELOW THE FOLD -->
+  <g id="about-section">
+    <line x1="96" y1="844" x2="1434" y2="844" stroke="url(#sectionRule)" stroke-width="1.2"/>
+
+    <text id="section-label" x="96" y="886" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13" font-weight="600" letter-spacing="2.6" fill="#22D3EE">01 / SOBRE MÍ</text>
+
+    <g id="section-heading" font-size="39" font-weight="700" letter-spacing="-1.2" fill="#EEF5F8">
+      <text x="94" y="940">Tecnología al servicio</text>
+      <text x="94" y="987">de las empresas</text>
+    </g>
+
+    <g id="section-intro" font-size="18.4" font-weight="400" letter-spacing="0.05">
+      <text x="790" y="899" fill="#A9BAC7"><tspan fill="#E5EEF3" font-weight="600">Trabajo como TI Senior en Optima Tech.</tspan> Gestiono entornos de</text>
+      <text x="790" y="930" fill="#A9BAC7">distintos clientes, desde sus redes y servidores hasta sus</text>
+      <text x="790" y="961" fill="#A9BAC7">plataformas en la nube.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,324 @@
+# Contenido público de luisfontecilla.cl
+#
+# Edita este archivo y regenera el sitio con `cargo run --release --locked`.
+# Los enlaces externos deben ser URLs https absolutas; el generador los valida
+# antes de escribir cualquier archivo. Los textos se basan en información
+# pública del perfil de GitHub y en datos entregados por el titular; no deben
+# inventar cargos, fechas, métricas, estudios ni certificaciones.
+
+[site]
+base_url = "https://luisfontecilla.cl"
+lang = "es-CL"
+title = "Luis Fontecilla — Ingeniero en Optima Tech"
+description = "Luis Fontecilla, Ingeniero en Optima Tech: redes e infraestructura desde 2018, con foco en Linux, cloud y automatización."
+author = "Luis Fontecilla"
+
+[profile]
+first_name = "Luis"
+last_name = "Fontecilla"
+role = "Ingeniero en Optima Tech"
+tagline = "Redes, Linux y cloud · Santiago, Chile"
+lead = "Mantengo redes y sistemas en funcionamiento, resuelvo incidentes y hoy profundizo mi trabajo en automatización, contenedores y nube."
+location = "Santiago, Chile"
+about_label = "Sobre mí"
+about_lead = "Trabajo como Ingeniero en Optima Tech."
+about_intro = "Gestiono entornos de distintos clientes, desde sus redes y servidores hasta sus plataformas en la nube."
+about_body = "Trabajo en redes e infraestructura desde 2018. A lo largo de mi trayectoria he dado soporte técnico en terreno, instalado y reparado redes FTTx y atendido incidentes de conectividad, con foco en el diagnóstico de fallas y la continuidad operativa. Hoy pongo el foco en la automatización, los contenedores, DevOps y la nube."
+about_closing = "En este sitio reúno las áreas en las que trabajo, lo que hago día a día en Optima Tech y las formas de contactarme."
+
+[social]
+github = "https://github.com/lufecito"
+linkedin = "https://www.linkedin.com/in/luis-felipe-fontecilla-pizarro-3aa47830a/"
+
+[experience]
+label = "Experiencia"
+heading = "Experiencia"
+status = "Rol actual"
+role = "Ingeniero en Optima Tech"
+summary = "En Optima Tech trabajo como Ingeniero para distintos clientes. Administro consolas Google y Microsoft, mantengo equipos y servidores, despliego sitios web y automatizo procesos; además me hago cargo de la infraestructura de red y de la ciberseguridad."
+company_context = "Somos una empresa de Outsourcing TI en Chile"
+company_link_text = "Visitar Optima Tech"
+company_url = "https://optimatech.cl/"
+responsibilities_title = "Responsabilidades y áreas de trabajo"
+responsibilities = [
+  "Administración de consolas Google y Microsoft.",
+  "Optimización y mantenimiento de equipos Windows, macOS y Linux.",
+  "Administración de servidores.",
+  "Desarrollo y despliegue de páginas web con CI/CD.",
+  "Infraestructura de red.",
+  "Ciberseguridad.",
+]
+
+[specializations]
+label = "Especialidades"
+heading = "Especialidades"
+intro = "Servicios técnicos para empresas: desde la operación diaria de redes, sistemas y nube hasta el desarrollo de páginas web, aplicaciones y entornos de IA."
+
+[[specializations.items]]
+id = "harness"
+number = "01"
+title = "Harness agénticos a medida para empresas"
+description = "Diseño entornos de IA para cada rol de la empresa. Según las tareas de cada cargo, defino qué habilidades (skills) necesita el agente, a qué sistemas se conecta mediante servidores MCP y qué herramientas (tools) puede usar."
+example = "Por ejemplo: un agente de soporte puede consultar tickets, mientras que uno de operaciones revisa el estado de los servicios."
+cta = "Conversemos sobre tu equipo"
+featured = true
+
+[[specializations.items.parts]]
+label = "Skills"
+summary = "Habilidades que el agente necesita para las tareas propias de cada cargo."
+detail = "Cada skill reúne instrucciones, criterios y pasos verificables para una tarea concreta. Se versiona y se prueba como cualquier otro componente antes de habilitarla para un rol."
+
+[[specializations.items.parts]]
+label = "MCP"
+summary = "Servidores que conectan al agente con los sistemas que ya usa la empresa."
+detail = "Un servidor MCP expone de forma controlada las operaciones de un sistema —consultas, lecturas o acciones— y delimita qué puede hacer el agente con cada una. Así la integración no depende de copiar datos entre herramientas."
+
+[[specializations.items.parts]]
+label = "Tools"
+summary = "Herramientas y acciones concretas que el agente puede ejecutar."
+detail = "Las tools definen acciones acotadas, con permisos y validaciones: crear un ticket, consultar un estado o preparar un cambio. El alcance se define por rol y se revisa antes de exponer acciones sensibles."
+
+[[specializations.items]]
+id = "devops"
+number = "02"
+title = "DevOps"
+description = "Llevo aplicaciones ya listas a producción y mantengo la plataforma donde corren: automatizo el despliegue con CI/CD, aplico optimización de recursos y rendimiento, endurezco la seguridad y administro la infraestructura en la nube como código."
+example = "Por ejemplo: un pipeline que construye la imagen de una aplicación, ejecuta las pruebas y la despliega en un entorno de staging antes de liberar a producción."
+cta = "Conversemos sobre tu infraestructura"
+
+[[specializations.items.parts]]
+label = "CI/CD"
+summary = "Pipelines reproducibles para construir, probar y desplegar aplicaciones ya listas."
+detail = "Automatizo la integración y la entrega continua con etapas de build, pruebas y despliegue progresivo. Cada cambio queda trazado y puede revertirse sin repetir el proceso a mano."
+
+[[specializations.items.parts]]
+label = "Infraestructura como código"
+summary = "Terraform y Ansible para crear y mantener entornos en AWS sobre servidores Linux."
+detail = "Defino redes, cómputo, almacenamiento y permisos en Terraform, y configuro servidores Linux con Ansible. La infraestructura queda versionada, revisable y reproducible entre entornos; los contenedores con Docker y Kubernetes completan el despliegue."
+
+[[specializations.items.parts]]
+label = "Optimización y hardening"
+summary = "Ajuste de recursos, rendimiento y seguridad en contenedores y servidores Linux."
+detail = "Reviso límites de CPU y memoria, escalado, imágenes base, usuarios, puertos expuestos y manejo de secretos. Endurecer la configuración reduce la superficie de ataque y hace más predecible el costo operativo."
+
+[[specializations.items]]
+id = "infraestructura-y-networking"
+number = "03"
+title = "Infraestructura y Networking"
+description = "Ordenamiento de racks, cableado estructurado, puntos de acceso, switches, firewalls y monitoreo. Experiencia en Cisco, UniFi, Palo Alto y Huawei. También diseño y opero la red que conecta los equipos de cada entorno, con foco en la estabilidad y el diagnóstico de incidentes."
+example = "Por ejemplo: ordenar un rack, etiquetar el cableado estructurado de una sucursal y configurar switches, puntos de acceso y firewall con monitoreo centralizado."
+cta = "Conversemos sobre tu red"
+
+[[specializations.items.parts]]
+label = "Racks y cableado estructurado"
+summary = "Ordenamiento de racks, gestión de cableado, etiquetado y buenas prácticas de instalación."
+detail = "Organizo equipos, energía y cableado desde el gabinete hasta el puesto de trabajo: patcheo, peinado, etiquetado y separación de tomas. Un rack ordenado simplifica el diagnóstico y reduce el tiempo de intervención."
+
+[[specializations.items.parts]]
+label = "Switches, AP y firewalls"
+summary = "Configuración de switches, puntos de acceso y firewalls según el diseño de la red y sus políticas."
+detail = "Configuro VLAN, enlaces troncales, segmentación, roaming de puntos de acceso (AP) y reglas de firewall. Trabajo con equipos Cisco, UniFi, Palo Alto y Huawei; la mención de estas marcas describe experiencia operativa, no certificaciones formales."
+
+[[specializations.items.parts]]
+label = "Monitoreo y diagnóstico"
+summary = "Monitoreo de disponibilidad y eventos de red para diagnosticar fallas con evidencia."
+detail = "Observo enlaces, equipos y servicios críticos, centralizo alertas y correlaciono eventos para ubicar la causa de un incidente. Cada intervención queda documentada para mantener la continuidad operativa."
+
+[[specializations.items]]
+id = "paginas-web"
+number = "04"
+title = "Páginas web"
+description = "Desarrollo sitios y páginas corporativas con HTML semántico, CSS responsivo y buenas prácticas de rendimiento y SEO técnico, desde el diseño hasta la publicación."
+example = "Por ejemplo: una página de presentación para una empresa, con contenido claro, navegación accesible y carga rápida en móvil."
+cta = "Conversemos sobre tu sitio"
+
+[[specializations.items.parts]]
+label = "HTML semántico y accesibilidad"
+summary = "Estructura clara, jerarquía de encabezados y componentes accesibles por teclado."
+detail = "Uso HTML semántico y atributos ARIA solo cuando aportan significado, cuidando foco visible, contraste y etiquetas descriptivas. El resultado funciona con lector de pantalla, teclado y distintos tamaños de pantalla."
+
+[[specializations.items.parts]]
+label = "CSS responsivo y rendimiento"
+summary = "Diseño fluido para móvil, tablet y escritorio, con recursos livianos y sin dependencias innecesarias."
+detail = "Construyo con CSS moderno, puntos de corte definidos por el contenido y activos locales optimizados. Evito JavaScript y librerías cuando no son necesarios para que la página sea rápida y fácil de mantener."
+
+[[specializations.items.parts]]
+label = "SEO técnico y entrega"
+summary = "Metadatos, sitemap, robots y publicación mediante CI/CD."
+detail = "Cuido título, descripción, URLs canónicas, Open Graph, sitemap.xml y robots.txt, además de la estructura de enlaces. La entrega incluye despliegue reproducible con CI/CD y verificación de enlaces y recursos."
+
+[[specializations.items]]
+id = "aplicaciones"
+number = "05"
+title = "Aplicaciones con backend"
+description = "Construyo aplicaciones completas: interfaz, API, base de datos y microservicios cuando el dominio lo justifica, con contratos claros y despliegue automatizado."
+example = "Por ejemplo: una aplicación interna de gestión de inventario con autenticación, API propia y una base de datos transaccional."
+cta = "Conversemos sobre tu aplicación"
+
+[[specializations.items.parts]]
+label = "Frontend y API"
+summary = "Interfaz de usuario, consumo de API y validaciones en ambos extremos."
+detail = "La interfaz se comunica con una API definida por contratos explícitos, con manejo de errores, estados de carga y autenticación. El frontend no asume reglas que solo valida el servidor."
+
+[[specializations.items.parts]]
+label = "Microservicios"
+summary = "Servicios independientes con contratos versionados y propiedad de datos definida."
+detail = "Cuando el dominio lo justifica, separo capacidades en servicios desplegables de forma independiente: cada servicio conserva la propiedad de datos de su dominio, expone contratos versionados (REST o eventos) y la comunicación entre servicios se hace mediante mensajería o llamadas sincrónicas controladas. Cada uno mantiene su propio pipeline de despliegue y su base de datos, evitando el acoplamiento por tablas compartidas."
+
+[[specializations.items.parts]]
+label = "Base de datos y despliegue"
+summary = "Modelo de datos, migraciones versionadas y publicación automatizada por entorno."
+detail = "Diseño esquemas relacionales o documentales según el caso, con migraciones reproducibles, índices y respaldo antes de cada cambio relevante. La aplicación se empaqueta en contenedores o artefactos reproducibles y se despliega mediante CI/CD, con configuración y secretos inyectados por entorno."
+
+[[specializations.items]]
+id = "cloud-administracion"
+number = "06"
+title = "Cloud & Administration"
+description = "Administro consolas Google y Microsoft, entornos cloud y servidores en operación, manteniendo identidades, correo, accesos y servicios funcionando."
+example = "Por ejemplo: gestionar usuarios y permisos en Google Workspace y Microsoft 365, revisar altas y bajas y ordenar las consolas de cada cliente."
+cta = "Conversemos sobre tu administración"
+
+[[specializations.items.parts]]
+label = "Google Workspace y Microsoft 365"
+summary = "Administración de identidades, correo, grupos, permisos y políticas de las suites de oficina."
+detail = "Gestiono cuentas, grupos, unidades organizativas, correo y colaboración en Google Workspace y Microsoft 365, aplicando permisos por rol y revisando accesos periódicamente. Las altas y bajas se ejecutan de forma ordenada para no dejar cuentas activas innecesarias."
+
+[[specializations.items.parts]]
+label = "Entornos cloud y servidores"
+summary = "Operación de plataformas en la nube y servidores en producción."
+detail = "Doy soporte y mantenimiento a servidores y servicios cloud, revisando disponibilidad, capacidad, respaldos y actualizaciones. Los cambios se documentan para mantener el entorno entendible."
+
+[[specializations.items.parts]]
+label = "Usuarios y soporte"
+summary = "Atención de solicitudes de cuentas, accesos y configuración."
+detail = "Atiendo solicitudes de cuentas, accesos y configuración, con diagnóstico inicial y registro del incidente. Cuando el caso excede el alcance, se deriva con la información necesaria."
+
+[[specializations.items]]
+id = "sistemas"
+number = "07"
+title = "Systems Engineering"
+description = "Optimizo y mantengo equipos Windows, macOS y Linux y administro servidores para que sigan disponibles, actualizados y documentados."
+example = "Por ejemplo: estandarizar la configuración de equipos de trabajo, automatizar tareas de mantenimiento y revisar la salud de un servidor."
+cta = "Conversemos sobre tus equipos"
+
+[[specializations.items.parts]]
+label = "Windows, macOS y Linux"
+summary = "Instalación, configuración, actualización y soporte de sistemas operativos."
+detail = "Estandarizo imágenes y configuraciones, gestiono actualizaciones y resuelvo fallas de sistema, aplicaciones y dispositivos. Las tareas repetitivas se automatizan con scripts y herramientas nativas."
+
+[[specializations.items.parts]]
+label = "Servidores"
+summary = "Administración de servidores, servicios, almacenamiento y respaldos."
+detail = "Superviso servicios críticos, espacio, actualizaciones y tareas programadas, y verifico que los respaldos existan y puedan restaurarse. Documento la configuración y los cambios de cada servidor."
+
+[[specializations.items.parts]]
+label = "Automatización y scripting"
+summary = "PowerShell, Bash y Python para tareas repetitivas de administración."
+detail = "Automatizo inventario, altas, respaldos, limpieza y verificaciones con scripts versionados. Lo que se ejecuta a mano una y otra vez se convierte en un proceso repetible y auditable."
+
+[[specializations.items]]
+id = "ciberseguridad"
+number = "08"
+title = "Cybersecurity"
+description = "Aplico controles de seguridad en los entornos que administro: accesos, superficie de exposición, configuraciones y respuesta ante incidentes."
+example = "Por ejemplo: revisar permisos, desactivar servicios innecesarios, segmentar la red y documentar el procedimiento ante una incidencia."
+cta = "Conversemos sobre tu seguridad"
+
+[[specializations.items.parts]]
+label = "Accesos e identidad"
+summary = "Control de permisos, cuentas privilegiadas y autenticación."
+detail = "Reviso quién accede a qué, elimino permisos innecesarios y recomiendo autenticación multifactor en cuentas críticas. El privilegio mínimo se aplica por rol y se revisa cuando cambian las funciones."
+
+[[specializations.items.parts]]
+label = "Superficie de exposición"
+summary = "Revisión de puertos, servicios, configuraciones y actualizaciones."
+detail = "Inventarío servicios expuestos, reviso configuraciones inseguras y mantengo actualizaciones al día. En redes, la segmentación y las reglas de firewall limitan el movimiento lateral."
+
+[[specializations.items.parts]]
+label = "Incidentes y continuidad"
+summary = "Detección, contención, respaldo y documentación de incidentes."
+detail = "Ante una incidencia sigo un orden: identificar, contener, erradicar y recuperar, dejando registro de lo ocurrido. Los respaldos y procedimientos de recuperación se prueban para reducir el tiempo de interrupción."
+
+[technologies]
+label = "Tecnologías"
+heading = "Ecosistema tecnológico"
+intro = "Herramientas y tecnologías que uso en el día a día, desde redes y servidores hasta automatización y nube."
+disclaimer = "La mención de estas tecnologías no acredita nivel de dominio ni certificación formal."
+
+[[technologies.items]]
+name = "Linux"
+area = "Sistemas operativos y servidores"
+detail = "Sistema operativo base para servidores, contenedores y automatización. Administro servicios, permisos, paquetes y tareas programadas desde la línea de comandos."
+
+[[technologies.items]]
+name = "AWS"
+area = "Nube"
+detail = "Nube pública para cómputo, almacenamiento, redes y servicios administrados. Diseño y mantengo recursos definidos como infraestructura, con foco en permisos y costo."
+
+[[technologies.items]]
+name = "Terraform"
+area = "Infraestructura como código"
+detail = "Infraestructura como código para declarar, versionar y reproducir recursos en la nube desde archivos revisables."
+
+[[technologies.items]]
+name = "Docker"
+area = "Contenedores"
+detail = "Empaquetado de aplicaciones y sus dependencias en imágenes reproducibles que se ejecutan igual en desarrollo y producción."
+
+[[technologies.items]]
+name = "Kubernetes"
+area = "Orquestación de contenedores"
+detail = "Orquestación de contenedores para desplegar, escalar y recuperar servicios mediante manifiestos declarativos."
+
+[[technologies.items]]
+name = "Microservicios"
+area = "Arquitectura de aplicaciones"
+detail = "Arquitectura que separa el dominio en servicios autónomos con contratos y despliegues independientes; se justifica cuando el equipo, el escalado o los ciclos de entrega lo requieren."
+
+[[technologies.items]]
+name = "CCNA"
+area = "Redes"
+note = "Mención en el perfil; no equivale a certificación formal."
+detail = "Conocimientos de fundamentos de redes: direccionamiento, conmutación, enrutamiento y resolución de problemas de conectividad."
+
+[[technologies.items]]
+name = "PowerShell"
+area = "Automatización y administración"
+detail = "Automatización de administración en Windows: inventario, usuarios, servicios, archivos y tareas repetitivas mediante scripts."
+
+[[technologies.items]]
+name = "Python"
+area = "Desarrollo y automatización"
+detail = "Lenguaje para automatizar tareas, consumir APIs, procesar datos y construir herramientas internas y servicios pequeños."
+
+[[technologies.items]]
+name = "Odoo"
+area = "Plataforma de gestión y desarrollo"
+detail = "Plataforma de gestión empresarial y desarrollo sobre Python; personalización de módulos, modelos de datos y flujos de negocio."
+
+[[technologies.items]]
+name = "MCP"
+area = "Tecnología emergente"
+detail = "Protocolo para que agentes de IA accedan de forma controlada a herramientas y datos de sistemas externos mediante servidores dedicados."
+
+[[technologies.items]]
+name = "Ansible"
+area = "Gestión de configuración y automatización"
+detail = "Automatizo la configuración de servidores Linux con inventarios y playbooks repetibles, para mantener cada entorno versionado y consistente."
+
+[[technologies.items]]
+name = "Rust"
+area = "Desarrollo de sistemas"
+detail = "Lenguaje compilado para construir herramientas de sistemas; este mismo sitio se genera con un constructor estático propio en Rust que compila contenido TOML y plantillas HTML."
+
+[contact]
+label = "Conversemos"
+heading = "Hablemos"
+intro = "Estoy abierto a conversaciones sobre tecnología, redes e infraestructura: puedes escribirme por LinkedIn o WhatsApp. Si tu consulta es comercial, el canal correspondiente es Optima Tech."
+location_prefix = "Ubicación"
+linkedin_title = "Contacto profesional"
+linkedin_cta = "Escribir por LinkedIn"
+linkedin_text = "Oportunidades profesionales, consultas técnicas e intercambio con la comunidad."
+optima_title = "Consultas comerciales"
+optima_cta = "Visitar Optima Tech"
+optima_text = "Servicios y colaboraciones comerciales a través de Optima Tech, empresa de outsourcing TI."
