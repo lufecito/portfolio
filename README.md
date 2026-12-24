@@ -1,8 +1,8 @@
 # Portafolio profesional de Luis Fontecilla
 
-Sitio personal y profesional de **Luis Fontecilla**, profesional de TI en **Santiago, Chile**, con domicilio previsto en **luisfontecilla.cl**. La primera versión está implementada y publicada en GitHub: un generador estático en Rust convierte contenido TOML y plantillas HTML en una página HTML/CSS sin JavaScript dentro de `dist/`. El tema visual es blanco y azul oscuro; «Experiencia» incluye una cronología de cinco roles aportada por el titular.
+Sitio personal y profesional de **Luis Fontecilla**, profesional de TI en **Santiago, Chile**, publicado en **`https://luisfontecilla.cl`**. La primera versión está implementada y en producción: un generador estático en Rust convierte contenido TOML y plantillas HTML en una página HTML/CSS sin JavaScript dentro de `dist/`. El tema visual es blanco y azul oscuro; «Experiencia» incluye una cronología de cinco roles aportada por el titular.
 
-> **Etapa del proyecto: primera versión publicada en GitHub; despliegue pendiente.** El código y el sitio generado están versionados en `https://github.com/lufecito/portfolio`, con `main` como rama de producción. Los flujos `.github/workflows/ci.yml` y `.github/workflows/deploy.yml` están creados. Falta autenticar la cuenta personal de Cloudflare, crear el proyecto de Pages, configurar los secretos del repositorio, conectar el dominio y delegar los DNS desde NIC Chile. El proyecto no guarda credenciales ni secretos.
+> **Etapa del proyecto: primera versión en producción.** El sitio está publicado en `https://luisfontecilla.cl` desde `https://github.com/lufecito/portfolio` (`main`) mediante GitHub Actions y Cloudflare Pages. El dominio y el TLS están activos en Cloudflare; `www.luisfontecilla.cl` redirige con **301** al dominio raíz. El repositorio no guarda credenciales ni secretos.
 
 ## Inicio rápido
 
@@ -72,8 +72,8 @@ El generador lee, renderiza y valida todo en memoria antes de escribir; solo esc
 - **Datos de contacto publicados:** el botón de WhatsApp, el correo de Optima Tech y el avatar de GitHub fueron autorizados por el titular para el sitio; el sitio no envía mensajes, correos ni consultas. El perfil de LinkedIn sigue sin poder relevarse directamente (HTTP 999); la cronología de «Experiencia» proviene de una exportación aportada por el titular.
 - **Verificación local:** las comprobaciones de navegador se hicieron con un Chromium headless sin perfil real, sin tráfico externo y sobre `file://`; no se probaron envíos reales de WhatsApp ni de correo.
 - **Fuera de alcance:** proyectos destacados, casos de éxito, blog, versión en inglés, modo oscuro alternativo, modo bilingüe, analítica y asistente.
-- **Despliegue pendiente:** los flujos de CI y despliegue ya están versionados en `.github/workflows/`; faltan la autenticación personal en Cloudflare, los secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`, el proyecto de Pages, la conexión del dominio y la validación de DNS/TLS. `public/_headers` y `public/_redirects` todavía no se han definido.
-- **Textos legales antes de desplegar:** «Términos y condiciones» y «Política de privacidad» son textos informativos breves basados solo en el comportamiento verificado del sitio local; no nombran un proveedor de alojamiento real ni afirman cumplimiento de una norma o legislación concreta. Antes de publicar, el titular debe confirmar qué registros de acceso técnico conserva el alojamiento elegido y por cuánto tiempo, revisar el canal de contacto y las operaciones de privacidad descritas (incluidos WhatsApp, LinkedIn, Optima Tech y el correo corporativo), y validar la redacción final. El texto público no contiene marcadores de posición legales; cualquier ajuste debe hacerse en `templates/components/legal.html` y regenerarse.
+- **Despliegue activo:** los flujos de CI y despliegue están en `.github/workflows/`; GitHub Actions compila, prueba y publica `dist/` en Cloudflare Pages. El dominio `luisfontecilla.cl` está activo en Cloudflare con TLS; los nameservers se delegaron manualmente en NIC Chile. La redirección de `www` usa una regla de Single Redirect 301 y la ofuscación de correo de Cloudflare está desactivada para conservar cero JavaScript. `public/_headers` y `public/_redirects` no se usan.
+- **Textos legales:** «Términos y condiciones» y «Política de privacidad» son textos informativos breves basados en el comportamiento verificado del sitio; no nombran un proveedor de alojamiento real ni afirman cumplimiento de una norma o legislación concreta. El titular debe revisar los registros de acceso que conserva el alojamiento y validar la redacción final. Cualquier ajuste debe hacerse en `templates/components/legal.html` y regenerarse.
 - **Tipografías:** no se descargan Space Grotesk, Aptos, Inter ni JetBrains Mono. Los títulos y las etiquetas de sección usan una pila encabezada por Aptos, con Noto Sans y alternativas locales del sistema; el texto corrido usa Inter, los metadatos técnicos JetBrains Mono y la marca y el botón de WhatsApp conservan Space Grotesk. Las fuentes se usan si están instaladas localmente; si no, se aplican las alternativas.
 - El prototipo decía «Ingeniero TI Senior»; la versión implementada usa «Redes, Linux y cloud · Santiago, Chile» como subtítulo y «Ingeniero en Optima Tech» como rol, conforme al contenido declarado y aprobado.
 
@@ -102,27 +102,27 @@ El generador lee, renderiza y valida todo en memoria antes de escribir; solo esc
 
 | Área | Decisión registrada |
 |------|---------------------|
-| Identidad | Luis Fontecilla, Santiago, Chile; dominio previsto `luisfontecilla.cl`, gestionado por el titular en NIC Chile. |
+| Identidad | Luis Fontecilla, Santiago, Chile; dominio publicado `luisfontecilla.cl`, gestionado por el titular en NIC Chile y delegado a Cloudflare. |
 | Ecosistema | Reputación personal y comunidad, oportunidades profesionales y CV, contacto comercial vía Optima Tech, conocimiento open source y técnico. |
 | Proyectos destacados | **Excluidos de V1 y del prototipo.** No hay sección, tarjetas, listados, marcadores ni candidatos. Los casos de éxito se definirán más adelante con criterios y permisos. |
 | Dirección visual | «Engineering Premium» en blanco y azul oscuro; tema claro único implementado localmente, con la composición original y el prototipo oscuro conservado como archivo histórico. |
 | Arquitectura | Generador estático propio y minimalista en Rust, HTML5 semántico y CSS; sin JavaScript inicial, sin servidor en tiempo de ejecución, sin WASM y sin base de datos. |
 | Dependencias | `serde` (con `derive`) y `toml`: el parser TOML oficial de Rust; el generador no usa paquetes de frontend. |
-| Repositorio y publicación | GitHub público `lufecito/portfolio`; `main` es producción; CI/CD con GitHub Actions; compilación y publicación en Cloudflare Pages mediante Direct Upload de `dist/`. Repositorio y workflows creados; despliegue pendiente de autenticación y configuración de Cloudflare. |
-| Autenticación en Cloudflare | Pendiente: la cuenta personal del titular debe autenticarse. Sin credenciales en el repositorio. |
-| Dominio y TLS | DNS delegado a Cloudflare para usar el dominio raíz; TLS con Universal SSL; `www` redirige con 301 a `https://luisfontecilla.cl`. Pendiente de configurar. |
-| Hoja de ruta | V1 primero; V1.1 y V2 opcional con aprobaciones separadas. GitHub ya publicado; Cloudflare y DNS pendientes. |
+| Repositorio y publicación | GitHub público `lufecito/portfolio`; `main` es producción; CI/CD con GitHub Actions; compilación y publicación en Cloudflare Pages mediante Direct Upload de `dist/`. En producción en `https://luisfontecilla.cl`. |
+| Autenticación en Cloudflare | Cuenta personal del titular autenticada; credenciales de API guardadas únicamente como secretos de GitHub Actions. Sin credenciales en el repositorio. |
+| Dominio y TLS | DNS delegado a Cloudflare (`dante.ns.cloudflare.com`, `deborah.ns.cloudflare.com`) desde NIC Chile; TLS activo con certificado emitido; `www` redirige con 301 a `https://luisfontecilla.cl`. |
+| Hoja de ruta | V1 publicada en producción; V1.1 y V2 opcional quedan sujetas a aprobaciones separadas. |
 
 ## Aprobaciones pendientes
 
 El historial de planificación se conserva en el dossier. Respecto de este estado:
 
-- **Autorizado e iniciado:** implementación local de la primera versión (generador, contenido, plantillas, estilos, recursos y pruebas).
+- **Autorizado e iniciado:** implementación local de la primera versión (generador, contenido, plantillas, estilos, recursos y pruebas); primera versión publicada en producción.
 - **Contenido:** CV final, estudios, certificaciones formales y métricas con evidencia. La trayectoria laboral ya proviene de la exportación aportada por el titular; otros datos de LinkedIn siguen pendientes.
-- **Identidad y contacto:** el titular autorizó usar su avatar público de GitHub, su número de WhatsApp y su correo de Optima Tech dentro del sitio; cualquier otro uso externo queda pendiente.
+- **Identidad y contacto:** el titular autorizó usar su avatar público de GitHub, su número de WhatsApp y su correo de Optima Tech dentro del sitio, que ya está publicado con esos datos; cualquier otro uso externo queda pendiente.
 - **Contacto comercial:** el sitio deriva a Optima Tech; no se habilitaron formularios, envíos automáticos ni canales adicionales.
 - **Diseño:** tema blanco y azul oscuro implementado localmente; tipografías definitivas descargables y validación en dispositivos reales pendientes.
-- **Infraestructura:** repositorio y workflows de GitHub Actions creados. Siguen pendientes: secretos de CI/CD, proyecto de Cloudflare Pages, cabeceras/redirecciones, delegación de DNS y publicación. La delegación debe preservar los registros existentes, incluidos los de correo.
-- **Publicación:** permiso explícito de lanzamiento ya dado; la publicación efectiva en Cloudflare Pages queda pendiente hasta completar la autenticación personal y la delegación manual en NIC Chile. Después, aprobaciones separadas para V1.1 y V2.
+- **Infraestructura:** repositorio, workflows de GitHub Actions, proyecto de Cloudflare Pages, secretos, DNS, TLS y redirección de `www` configurados y verificados. El despliegue automático desde `main` está activo.
+- **Publicación:** publicada en `https://luisfontecilla.cl` el 23 de diciembre de 2026. V1.1 y V2 requieren aprobaciones separadas.
 
 Las decisiones y aprobaciones se detallan en la [hoja de ruta](./docs/04-hoja-de-ruta.md).

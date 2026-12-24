@@ -1,6 +1,6 @@
 # 03 — Arquitectura y despliegue
 
-Este documento archiva la arquitectura técnica acordada para el portafolio y el plan de publicación. El repositorio GitHub (`lufecito/portfolio`) y los flujos de CI/CD ya están creados; Cloudflare, el DNS y la publicación siguen pendientes de autenticación personal y configuración. Las secciones siguientes conservan las decisiones y el plan original.
+Este documento archiva la arquitectura técnica acordada para el portafolio y el plan de publicación. El sitio está publicado en `https://luisfontecilla.cl` mediante GitHub Actions y Cloudflare Pages; el resto del documento conserva las decisiones y el plan original, con el estado actualizado en la sección 8.
 
 ## 1. Decisiones del titular
 
@@ -131,26 +131,25 @@ La política CSP concreta y el resto de valores se definirán e inspeccionarán 
 
 ## 6. Dominio, DNS, TLS y redirecciones
 
-| Aspecto | Plan |
-|---------|------|
+| Aspecto | Decisión y estado |
+|---------|-------------------|
 | Titularidad y registro | El titular gestiona el dominio en NIC Chile, incluida la renovación |
-| Servidores de nombres | NIC Chile sigue siendo la interfaz de gestión del dominio; para usar Cloudflare con el dominio raíz se requiere delegar los servidores de nombres a Cloudflare |
+| Servidores de nombres | NIC Chile sigue siendo la interfaz de gestión del dominio; los servidores de nombres se delegaron manualmente a Cloudflare |
 | Dominio raíz | `https://luisfontecilla.cl` como dirección canónica |
 | Subdominio `www` | `www.luisfontecilla.cl` redirige con **301** a `https://luisfontecilla.cl` |
-| Certificado | Cloudflare Universal SSL para servir HTTPS |
-| DNS existente | Antes de delegar debe inventariarse y conservarse el DNS actual; es imprescindible preservar los registros de correo y cualquier otro servicio existente |
+| Certificado | TLS activo con certificado emitido para `luisfontecilla.cl` |
+| DNS existente | No se observaron registros DNS públicos ni DNSSEC activo antes de la delegación |
 | Permisos | Cualquier cambio de nameservers o de registros DNS requiere autorización y coordinación del titular |
-| Estado | No se ha accedido a NIC Chile ni a Cloudflare; no se ha cambiado ningún registro |
+| Estado | Zona activa en Cloudflare; nameservers `dante.ns.cloudflare.com` y `deborah.ns.cloudflare.com` delegados desde NIC Chile |
 
-Secuencia prevista, solo cuando exista autorización:
+Secuencia ejecutada:
 
-1. Respaldar la zona DNS actual y listar los registros que deben conservarse, incluidos los de correo.
-2. Crear la zona del dominio en Cloudflare y recrear los registros preservados.
-3. Verificar que el dominio quede activo en Cloudflare.
-4. Asociar `luisfontecilla.cl` y `www.luisfontecilla.cl` al proyecto de Cloudflare Pages.
-5. Delegar los servidores de nombres a Cloudflare desde NIC Chile, en una ventana coordinada.
-6. Comprobar emisión de Universal SSL, HTTPS en ambos nombres y redirección 301 de `www` al dominio raíz.
-7. Verificar que el correo y los demás servicios preservados sigan funcionando.
+1. Verificar el estado previo: dominio registrado, sin registros DNS públicos ni DNSSEC activo.
+2. Crear la zona `luisfontecilla.cl` en la cuenta personal de Cloudflare.
+3. Crear el CNAME proxied del dominio raíz hacia `luisfontecilla.pages.dev` y el registro proxied de `www`; asociar el dominio raíz a Cloudflare Pages.
+4. Crear una regla de Single Redirect para `www` hacia el dominio raíz con 301, conservando ruta y query string.
+5. Delegar manualmente los nameservers a Cloudflare desde NIC Chile.
+6. Verificar zona activa, HTTPS, contenido idéntico a `dist/` y redirección 301 de `www`; desactivar la ofuscación de correo de Cloudflare para no inyectar JavaScript.
 
 ## 7. Referencias consultadas
 
@@ -168,10 +167,10 @@ Las siguientes fuentes de Cloudflare fueron las referencias existentes de la pla
 - [x] Repositorio creado o configurado
 - [x] Generador Rust implementado
 - [x] Flujos de GitHub Actions creados
-- [ ] Proyecto de Cloudflare Pages creado
-- [ ] Secretos configurados
-- [ ] Dominio conectado o DNS delegado
-- [ ] TLS y redirección de `www` verificados
+- [x] Proyecto de Cloudflare Pages creado
+- [x] Secretos configurados
+- [x] Dominio conectado o DNS delegado
+- [x] TLS y redirección de `www` verificados
 - [x] Publicación autorizada
 
-El repositorio público `lufecito/portfolio` y los workflows de CI y despliegue ya están creados. El proyecto de Cloudflare Pages, los secretos, el dominio, el DNS, TLS y la publicación siguen pendientes de la autenticación personal en Cloudflare y de la delegación manual en NIC Chile. El detalle del estado vigente está en el [README](../README.md).
+El sitio está publicado en `https://luisfontecilla.cl`: el repositorio público `lufecito/portfolio` despliega `main` con GitHub Actions y Cloudflare Pages. La zona está activa y el certificado HTTPS, la redirección `www` 301 y la correspondencia con `dist/` fueron verificados el 23 de diciembre de 2026. `public/_headers` y `public/_redirects` no se utilizan; la redirección se administra en Cloudflare. El detalle del estado vigente está en el [README](../README.md).

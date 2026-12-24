@@ -6,7 +6,7 @@ Esta hoja de ruta ordena el paso de la planificación a la publicación en fases
 >
 > **Nota de estado — primera versión local en desarrollo.** El titular aprobó el diseño y autorizó iniciar el desarrollo. La Fase 2 ya cuenta con una primera versión local en este directorio (generador Rust, contenido TOML, plantillas, estilos, recursos y pruebas), sin CI/CD, sin proyecto de Cloudflare Pages, sin cambios de DNS y sin publicación. Cuando el desarrollo esté listo, el despliegue a Cloudflare Pages se hará con la cuenta **personal** del titular: el titular iniciará sesión personalmente en Cloudflare con el correo de su cuenta personal, que indicará directamente en ese momento; el correo y las credenciales no se guardan en el repositorio.
 
-> **Nota de estado — publicación en curso (23 de diciembre de 2026).** El titular autorizó ejecutar la publicación. El repositorio público `lufecito/portfolio` y los workflows de GitHub Actions ya están creados. Cloudflare Pages, los secretos y el DNS siguen pendientes de la autenticación personal en `fontecilla.ilich@gmail.com` y de la delegación manual en NIC Chile.
+> **Nota de estado — publicación completada (23 de diciembre de 2026).** El sitio está publicado en `https://luisfontecilla.cl` desde `lufecito/portfolio` (`main`) mediante GitHub Actions y Cloudflare Pages. La zona de Cloudflare está activa, el TLS está emitido, `www` redirige con 301 al dominio raíz y la delegación se realizó manualmente en NIC Chile.
 
 ## 1. Resumen de fases
 
@@ -14,9 +14,9 @@ Esta hoja de ruta ordena el paso de la planificación a la publicación en fases
 |------|----------|----------------------|---------------------|--------|
 | 0. Planificación | Reunir decisiones, contenidos y dirección visual | Dossier y prototipo | Aprobaciones de contenido y diseño | Documentación base reunida; aprobaciones pendientes |
 | 1. Contenido y revisión visual | Completar y validar textos, datos, permisos y diseño | Contenido validado y diseño aprobado | Aprobación explícita de contenido y revisión visual | Pendiente |
-| 2. Desarrollo V1 | Implementar el sitio estático | Generador, plantillas, estilos, contenido TOML y CI | Autorización explícita para desarrollar | En curso: primera versión implementada y publicada en GitHub; CI/CD creado; falta configuración de Cloudflare |
-| 3. Validación | Comprobar calidad, seguridad, accesibilidad y rendimiento | Informe de verificación con evidencia | Resultados conformes y correcciones aplicadas | No iniciado |
-| 4. Publicación | Poner el sitio en producción | Sitio en Cloudflare Pages con dominio y TLS operativos | Permiso explícito de publicación | En curso: autorización dada; Cloudflare y DNS pendientes |
+| 2. Desarrollo V1 | Implementar el sitio estático | Generador, plantillas, estilos, contenido TOML y CI | Autorización explícita para desarrollar | Completado: primera versión implementada, con CI/CD y publicada |
+| 3. Validación | Comprobar calidad, seguridad, accesibilidad y rendimiento | Informe de verificación con evidencia | Resultados conformes y correcciones aplicadas | Verificación de publicación completada; validación en dispositivos reales pendiente |
+| 4. Publicación | Poner el sitio en producción | Sitio en Cloudflare Pages con dominio y TLS operativos | Permiso explícito de publicación | Completado: `https://luisfontecilla.cl` activo con HTTPS y www 301 |
 | 5. V1.1 | Ampliar alcance tras el lanzamiento | Bilingüe, blog, casos anonimizados y analítica | Aprobación separada | No planificada en detalle |
 | 6. V2 opcional | Explorar capacidades interactivas | Diagramas, demos, documentación pública y asistente | Evaluación y aprobación separadas | Opcional, sin compromiso |
 
@@ -91,10 +91,10 @@ El titular aprobó el diseño y autorizó iniciar el desarrollo. La primera entr
 - [x] SEO técnico: `lang="es-CL"`, título, descripción, `canonical`, Open Graph básico, `sitemap.xml` y `robots.txt`.
 - [x] Pruebas de integración del generador y del resultado generado, más pruebas unitarias.
 - [x] Salida lista para abrir en `dist/`, con rutas relativas.
-- [ ] Flujos de GitHub Actions (`ci.yml`, `deploy.yml`).
-- [ ] Cabeceras de seguridad y redirecciones (`public/_headers`, `public/_redirects`).
-- [ ] Contenido pendiente de validación (CV, canal de contacto general, formación y certificaciones) y permiso explícito de publicación.
-- [ ] Autenticación personal del titular en Cloudflare Pages con su cuenta personal cuando el desarrollo esté listo; sin credenciales en el repositorio.
+- [x] Flujos de GitHub Actions (`ci.yml`, `deploy.yml`).
+- [x] Redirección de `www` configurada en Cloudflare; cabeceras de seguridad en `public/_headers` pendientes.
+- [x] Permiso explícito de publicación otorgado; el contenido ampliado (CV, formación y certificaciones) queda pendiente para una fase posterior.
+- [x] Autenticación personal del titular en Cloudflare completada; credenciales guardadas como secretos y ausentes del repositorio.
 
 **Criterios de cierre:**
 
@@ -190,12 +190,12 @@ La meta de JavaScript inicial es coherente con la decisión de no incluir JavaSc
 |---------|--------|--------------------------|
 | Contenido y datos personales | Pendiente | Titular |
 | Diseño visual y tema claro | Implementación local en blanco y azul oscuro; aprobación final y validación en dispositivos reales pendientes | Titular |
-| Implementación V1 | Autorizada; primera versión publicada en GitHub | Titular |
-| Creación de repositorio, cuentas, proyectos o secretos | Repositorio y workflows autorizados y creados; secretos de Cloudflare pendientes | Titular |
-| Delegación de DNS y cambios en NIC Chile o Cloudflare | Administración con la cuenta personal autorizada; autenticación y cambio manual en NIC Chile pendientes | Titular |
-| Publicación | Autorizada; pendiente de completar Cloudflare y DNS | Titular |
+| Implementación V1 | Publicada en `https://luisfontecilla.cl` | Titular |
+| Creación de repositorio, cuentas, proyectos o secretos | Repositorio, workflows, proyecto de Pages y secretos configurados | Titular |
+| Delegación de DNS y cambios en NIC Chile o Cloudflare | Nameservers delegados manualmente en NIC Chile; zona de Cloudflare activa | Titular |
+| Publicación | Completada el 23 de diciembre de 2026 | Titular |
 | V1.1 y V2 | No autorizadas | Titular, con evaluación separada |
 
-La configuración remota comenzó: el repositorio GitHub y los workflows están creados. No se ha autenticado Cloudflare, no se ha creado el proyecto de Pages, no se han cargado secretos, no se ha modificado DNS y no se ha publicado el sitio. La delegación en NIC Chile será manual del titular.
+El sitio está publicado en `https://luisfontecilla.cl` desde el repositorio `lufecito/portfolio` mediante GitHub Actions y Cloudflare Pages. La configuración remota de GitHub, Cloudflare y NIC Chile fue completada y verificada.
 
 Para revisar el detalle de cada decisión, consultar el [README](../README.md), la [estrategia y contenidos](./01-estrategia-y-contenidos.md), el [diseño visual](./02-diseno-visual.md) y la [arquitectura y despliegue](./03-arquitectura-y-despliegue.md).
